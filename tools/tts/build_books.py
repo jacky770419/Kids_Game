@@ -32,6 +32,19 @@ def fresh(dst, src):
     return os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src)
 
 
+def white_bg(src):
+    """Codex 偶爾輸出透明底的 PNG；cutout 只認白底（透明處會變黑），所以先鋪到白底上、存成暫存檔。"""
+    im = Image.open(src)
+    if im.mode not in ('RGBA', 'LA') and 'transparency' not in im.info:
+        return src
+    im = im.convert('RGBA')
+    bg = Image.new('RGB', im.size, 'white')
+    bg.paste(im, mask=im.split()[3])
+    tmp = os.path.join(ROOT, '_tts', 'art', '_work', '_flat.png')
+    bg.save(tmp)
+    return tmp
+
+
 def do_art(sid, out):
     opt = ART_OPT.get(sid, {})
     holes, maxs, skip = opt.get('holes', {}), opt.get('max', {}), set(opt.get('skip', []))
@@ -56,7 +69,7 @@ def do_art(sid, out):
             dst = os.path.join(out, name.replace('_', '-') + '.png')
             if fresh(dst, src):
                 continue
-            sub = cutout(src, holes.get(name))
+            sub = cutout(white_bg(src), holes.get(name))
             s = maxs.get(name, DEFAULT_MAX) / max(sub.size)
             im = sub.resize((round(sub.width * s), round(sub.height * s)), Image.LANCZOS)
             im.quantize(256, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE).save(dst, optimize=True)
