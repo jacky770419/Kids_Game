@@ -9,8 +9,10 @@
    中英文切換：每個故事兩種語言各錄一份（文字、時間、音檔都分開），分鏡共用——
    分鏡是照「第幾句開始後幾秒」寫的，兩種語言句數一樣，英文那句比較長就照比例拉長。
 
-   沒有自動翻頁：一頁念完右邊的「下一頁」變綠色跳一下，她可以先點角色玩，自己決定什麼時候翻。
-   翻頁一定是她按的，所以每頁的 audio.play() 都在手勢裡，iPad 不會擋。
+   平常不自動翻頁：一頁念完右邊的「下一頁」變綠色跳一下，她可以先點角色玩，自己決定什麼時候翻。
+   右上角的「自動播放」打開時，一頁念完停 AUTO_WAIT 秒就自己翻，最後一頁念完直接出「說完了」。
+   自動翻頁的 audio.play() 不在手勢裡，但同一個 <audio> 已經在她按的時候播過，iPad 會放行；
+   萬一被擋，「再聽一次」照樣變黃色跳（見 play()）。
 
    畫面（新版「浮起來的才能按」，樣式在 css/story.css，共用的在 css/base.css、js/ui.js）：
      舞台、字幕板是平的；按鈕都在左右兩側（回家、換故事、上一頁｜這一頁再聽一次、下一頁）。
@@ -36,6 +38,7 @@
   const dotsEl = $('dots');
   const backBtn = $('backBtn');
   const replayBtn = $('replayBtn');
+  const autoBtn = $('autoBtn');
   const stPrev = $('stPrev');
   const stNext = $('stNext');
   const endOverlay = $('endOverlay');
@@ -98,6 +101,29 @@
     try { localStorage.setItem(DONE_KEY, JSON.stringify(Array.from(doneSet))); } catch (e) { /* 略過 */ }
     addStar(cards.get(id));
   }
+
+  /* 自動播放：開關存在裝置上。念完一頁等一下再翻，讓最後一個動作做完、她看一眼。 */
+  const AUTO_KEY = 'kidsStoryAuto';
+  const AUTO_WAIT = 1800;
+  let auto = false;
+  try { auto = localStorage.getItem(AUTO_KEY) === '1'; } catch (e) { /* 讀不到就關著 */ }
+  let autoTimer = 0;
+  function stopAuto() { clearTimeout(autoTimer); autoTimer = 0; }
+  function armAuto() {
+    stopAuto();
+    if (!auto || !story || !done || instant || !endOverlay.hidden || document.hidden) return;
+    autoTimer = setTimeout(() => {
+      autoTimer = 0;
+      if (!auto || !story || !done || !endOverlay.hidden) return;
+      if (pageIdx + 1 < story.pages.length) showPage(pageIdx + 1);
+      else showEnd();
+    }, AUTO_WAIT);
+  }
+  function showAuto() {
+    autoBtn.setAttribute('aria-pressed', auto ? 'true' : 'false');
+    autoBtn.setAttribute('aria-label', auto ? '自動播放：開' : '自動播放：關');
+  }
+  showAuto();
 
   const click = () => { if (window.Sound) Sound.click(); };
   const pop = () => { if (window.Sound) Sound.pop(); };
@@ -630,6 +656,7 @@
     setTalking(null, 0);
     // 念完了：「下一頁」從白色變綠色、小跳一下（綠色＝可以往下走了；沒念完也能按，只是不提示）
     stNext.classList.add('go', 'ready');
+    armAuto();
   }
 
   /* ---------- 翻頁 ---------- */
@@ -680,6 +707,7 @@
   const clampRatio = (k) => Math.max(0.6, Math.min(2.5, k));
 
   function showPage(i, silent) {
+    stopAuto();
     cancelAnimationFrame(raf);
     raf = 0;
     audio.pause();
@@ -795,6 +823,7 @@
     playScreen.hidden = false;
     backBtn.hidden = false;
     replayBtn.hidden = false;
+    autoBtn.hidden = false;
     endOverlay.hidden = true;
     document.body.classList.add('playing');     // 回家／換故事變成左邊一直排、小熊收起來（css/story.css）
     dotsEl.innerHTML = story.pages.map(() => '<i></i>').join('');
@@ -806,6 +835,7 @@
   }
 
   function showSelect() {
+    stopAuto();
     cancelAnimationFrame(raf);
     raf = 0;
     audio.pause();
@@ -815,6 +845,7 @@
     selectScreen.hidden = false;
     backBtn.hidden = true;
     replayBtn.hidden = true;
+    autoBtn.hidden = true;
     endOverlay.hidden = true;
     document.body.classList.remove('playing');
     guide.set(LINE_PICK);
@@ -822,6 +853,7 @@
 
   // 說完了：封面當主角，記一顆星星
   function showEnd() {
+    stopAuto();
     audio.pause();
     endCover.style.backgroundImage = 'url("' + staging.cover.bg + '")';
     endCover.innerHTML = coverArt(staging.cover);
@@ -837,13 +869,21 @@
   });
   stPrev.addEventListener('click', () => { if (pageIdx > 0) { click(); showPage(pageIdx - 1); } });
   replayBtn.addEventListener('click', () => { click(); showPage(pageIdx); });
+  // 開：這一頁已經念完就直接開始倒數；關：正在倒數的取消，念完停在這一頁
+  autoBtn.addEventListener('click', () => {
+    click();
+    auto = !auto;
+    try { localStorage.setItem(AUTO_KEY, auto ? '1' : '0'); } catch (e) { /* 存不了就只管這一次 */ }
+    showAuto();
+    if (auto) armAuto(); else stopAuto();
+  });
   backBtn.addEventListener('click', () => { click(); showSelect(); });
   $('againBtn').addEventListener('click', () => { click(); endOverlay.hidden = true; showPage(0); });
   $('otherBtn').addEventListener('click', () => { click(); showSelect(); });
 
   // 切到別的 App、螢幕關掉：故事停下來；回來按「再聽一次」從這一頁重聽
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden && story) { audio.pause(); replayBtn.classList.add('pulse'); }
+    if (document.hidden && story) { stopAuto(); audio.pause(); replayBtn.classList.add('pulse'); }
   });
   window.addEventListener('resize', () => { if (story) layout(); });
   // 字型（粉圓、Andika）比較晚才載好的話字寬會變：載好了把目前這一段字幕重新量一次，才不會超出字幕板

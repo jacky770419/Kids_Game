@@ -23,7 +23,11 @@
   </div>
   <div id="guide" class="guide" data-guide="選ㄒㄩㄢˇ 一ㄧˊ 個˙ㄍㄜ 故ㄍㄨˋ 事ㄕˋ"></div>
   <span class="spacer"></span>
-  <button id="replayBtn" type="button" class="btn xl" aria-label="這一頁再聽一次" hidden><i data-ic="replay"></i></button>
+  <div class="nav-r">
+    <button id="replayBtn" type="button" class="btn xl" aria-label="這一頁再聽一次" hidden><i data-ic="replay"></i></button>
+    <!-- 自動播放：開著的時候一頁念完自己翻下一頁，一路念到「說完了」。開關記在裝置上（localStorage kidsStoryAuto） -->
+    <button id="autoBtn" type="button" class="btn xl" aria-label="自動播放" aria-pressed="false" hidden><i data-ic="auto"></i></button>
+  </div>
 </header>
 
 <main id="storySelect">

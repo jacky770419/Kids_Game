@@ -61,6 +61,7 @@
     ear: '<path d="M7 10a5 5 0 0 1 10 0c0 3-3 3.5-3 6.5a3 3 0 0 1-5.5 1.5"/><path d="M10 11a2 2 0 0 1 4 0c0 1-1 1.5-1.5 2"/>',
     play: '<path d="M8 5.5v13l10-6.5z"/>',
     pause: '<path d="M8 5.5v13M16 5.5v13"/>',
+    auto: '<path d="M4 6v12l7.5-6z"/><path d="M12.5 6v12l7.5-6z"/>',
     cards: '<rect x="3.5" y="6" width="9" height="12" rx="2"/><rect x="11.5" y="6" width="9" height="12" rx="2"/>',
     help: '<path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7"/><path d="M12 16.8v.2"/>'
   };

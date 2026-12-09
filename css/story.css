@@ -188,6 +188,17 @@ body.story {
 }
 @keyframes st-nudge { 50% { transform: translateY(-8px); } }
 
+/* 右上：再聽一次、自動播放。自動播放開著＝綠色、按下去的樣子（不浮）；關著＝一般白色按鈕 */
+.story .nav-r { display: flex; gap: 16px; position: relative; z-index: 120; }
+#autoBtn[aria-pressed="true"] {
+  background: var(--go);
+  color: #fff;
+  --lip: var(--go-lip);
+  transform: translateY(4px);
+  box-shadow: 0 4px 0 var(--lip);
+}
+#autoBtn[aria-pressed="true"]:active { transform: translateY(6px); box-shadow: 0 2px 0 var(--lip); }
+
 @media (orientation: landscape) {
   .story.playing .top {
     position: absolute;
@@ -199,7 +210,7 @@ body.story {
     pointer-events: none;          /* 這一列只是把按鈕擺好，中間是空的，不能擋住舞台 */
   }
   .story.playing .nav { flex-direction: column; gap: 24px; pointer-events: auto; }
-  .story.playing #replayBtn { pointer-events: auto; }
+  .story.playing .nav-r { flex-direction: column; gap: 24px; pointer-events: auto; }
 }
 
 /* 直向：上排＝回家、換故事……再聽一次；舞台整排寬；下面一排＝上一頁｜字幕板｜下一頁。
