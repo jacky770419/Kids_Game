@@ -1,0 +1,226 @@
+{
+ "id": "ai-voice",
+ "title": "小圓聽錯了",
+ "title_en": "Dot Heard It Wrong",
+ "size": "短",
+ "roles": {
+  "小葵": "五歲的小女孩，聲音清亮、好奇，愛問問題，發現破綻時會咯咯笑，認真起來很有主見。",
+  "小圓": "爸爸帶回家的 AI 小機器人，說話前先「叮」一聲，口氣輕快、有一點呆萌，說錯時會老實道歉。"
+ },
+ "cast": {
+  "小葵": {
+   "find": "童_女",
+   "en": "Tilly"
+  },
+  "小圓": {
+   "find": "夏侯儀_Yu",
+   "en": "Valf - Young, Playful"
+  }
+ },
+ "polyphones": [
+  {
+   "char": "會",
+   "where": "第1頁『它會聽』",
+   "read": "huì"
+  },
+  {
+   "char": "塞",
+   "where": "第1頁『塞滿了餅乾』",
+   "read": "sāi"
+  },
+  {
+   "char": "肚",
+   "where": "第2頁『肚子的歌』『肚子餓了』『不是肚子』",
+   "read": "dù"
+  },
+  {
+   "char": "隻",
+   "where": "第3頁『一隻貓』，第7頁『一隻貓』『這是一隻貓』",
+   "read": "zhī"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小葵是五歲的女孩，黑色短髮綁兩個小馬尾、有齊瀏海，穿粉藍色洋裝和白襪子，坐在地毯上，手上拿著一塊餅乾，臉頰鼓鼓的。小圓是一顆白色圓球小機器人，比籃球小一點，前面有淺藍色螢幕臉，兩個藍色圓點眼睛和一條彎彎的嘴，頭頂一根小天線亮著藍燈，底下三個小輪子，在矮桌上。黑貓煤球全身黑毛、黃眼睛，脖子上繫著一個紅色小鈴鐺，趴在沙發上。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "小圓的身體裡，有人工智慧，大家也叫它AI。它會聽人說話。",
+     "en": "Inside Dot is artificial intelligence, also called AI. Dot listens when people talk."
+    },
+    {
+     "who": "小葵",
+     "tag": "happy",
+     "text": "小圓，放兔子的歌！",
+     "en": "Dot, play the bunny song!"
+    },
+    {
+     "who": "旁白",
+     "text": "可是，小葵的嘴巴裡，塞滿了餅乾。",
+     "en": "But Kiki's mouth is full of cookies."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小圓的螢幕上出現一個圓圓的大肚子，肚子上畫著笑臉；小葵吞下餅乾，笑著指著螢幕。",
+   "lines": [
+    {
+     "who": "小圓",
+     "text": "叮！好的。播放，肚子的歌。",
+     "en": "Ding! Okay. Playing the tummy song."
+    },
+    {
+     "who": "旁白",
+     "text": "小圓唱：咕嚕，咕嚕，肚子餓了。",
+     "en": "Dot sings, \"Rumble, rumble, my tummy wants food.\""
+    },
+    {
+     "who": "旁白",
+     "text": "小葵嚼完餅乾，吞下去。",
+     "en": "Kiki chews her cookie and swallows it."
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "不對啦！是兔子，不是肚子！",
+     "en": "No! Bunny, not tummy!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的廚房門口，看得到客廳另一頭的小圓，距離很遠。",
+   "act": "小葵拿著一杯牛奶站在廚房門口，離小圓好遠，小聲地說話；煤球在她腳邊；遠處小圓的螢幕上出現一頂紅色的帽子，帽子要畫大、畫清楚，可以用放大框把螢幕畫出來。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "小葵跑去廚房拿牛奶，在門口小聲地說。",
+     "en": "Kiki runs to the kitchen for milk. At the door, she speaks softly."
+    },
+    {
+     "who": "小葵",
+     "tag": "whispering",
+     "text": "小圓，給我看一隻貓。",
+     "en": "Dot, show me a cat."
+    },
+    {
+     "who": "小圓",
+     "text": "叮！好的。這是一頂帽子。",
+     "en": "Ding! Okay. Here's a hat."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小葵跑回客廳，指著螢幕上的紅帽子；煤球跳上沙發扶手，歪著頭看帽子。",
+   "lines": [
+    {
+     "who": "小葵",
+     "tag": "surprised",
+     "text": "帽子？我說的是貓！",
+     "en": "A hat? I said cat!"
+    },
+    {
+     "who": "旁白",
+     "text": "家裡的黑貓煤球跳上沙發，歪著頭看帽子。",
+     "en": "Pepper, the black cat, jumps onto the sofa and tilts her head at the hat."
+    },
+    {
+     "who": "小圓",
+     "text": "叮！對不起，我聽錯了。",
+     "en": "Ding! Sorry. I heard it wrong."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小葵站在地毯另一頭，望著矮桌上的小圓發問；小圓的螢幕上畫著：一個聲音波浪變成一排小方塊和短線（代表文字，不要寫真的字），旁邊一個問號。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "小圓，你的耳朵壞掉了嗎？",
+     "en": "Dot, are your ears broken?"
+    },
+    {
+     "who": "小圓",
+     "text": "叮！我先把聲音變成字，再猜妳的意思。",
+     "en": "Ding! I turn sounds into words. Then I guess what you mean."
+    },
+    {
+     "who": "小圓",
+     "text": "嘴裡有東西，或離我太遠、太小聲，我就可能猜錯。",
+     "en": "If your mouth is full, you're too far away, or you speak too quietly, I might guess wrong."
+    },
+    {
+     "who": "小葵",
+     "tag": "surprised",
+     "text": "原來，你是照聽到的聲音猜的！",
+     "en": "Oh! You guess from the sounds you hear!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小葵把牛奶杯放在矮桌上，拍拍手，走到小圓正前面，挺起胸膛。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "小葵放下牛奶，走到小圓前面。",
+     "en": "Kiki puts down her milk and walks right up to Dot."
+    },
+    {
+     "who": "小葵",
+     "tag": "proud",
+     "text": "這次，我要靠近，說慢一點，說清楚！",
+     "en": "This time, I'll get close and speak slowly and clearly!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小葵張大嘴巴，一個字一個字慢慢說；小圓的螢幕上出現一隻黑貓的照片；煤球從沙發上探頭，盯著螢幕。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "小圓，請，給我看，一隻，貓。",
+     "en": "Dot, please, show me, a cat."
+    },
+    {
+     "who": "小圓",
+     "tag": "happy",
+     "text": "叮！好的。這是一隻貓！",
+     "en": "Ding! Okay. Here's a cat!"
+    },
+    {
+     "who": "旁白",
+     "text": "煤球看到螢幕上的貓，喵了一聲。",
+     "en": "Pepper sees the cat on the screen and says, \"Meow!\""
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小圓的螢幕上，一隻小白兔在跳舞；小葵和煤球在地毯上一起跳舞，小葵學兔子豎起兩根手指當耳朵。",
+   "lines": [
+    {
+     "who": "小葵",
+     "tag": "excited",
+     "text": "小圓，放，兔子的歌！",
+     "en": "Dot, play the bunny song, please!"
+    },
+    {
+     "who": "小圓",
+     "tag": "happy",
+     "text": "叮！這次我聽清楚了。播放，兔子的歌！",
+     "en": "Ding! This time I heard you clearly. Playing the bunny song!"
+    },
+    {
+     "who": "旁白",
+     "text": "小葵和煤球，跟著兔子的歌，一起跳舞。",
+     "en": "Kiki and Pepper dance along to the bunny song."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "id": "ai-robot",
+ "title": "機器人都有AI嗎？",
+ "title_en": "Do All Robots Have AI?",
+ "size": "短",
+ "roles": {
+  "小葵": "五歲的小女孩，聲音清亮、好奇，愛問問題，發現破綻時會咯咯笑，認真起來很有主見。",
+  "小圓": "爸爸帶回家的 AI 小機器人，說話前先「叮」一聲，口氣輕快、有一點呆萌，說錯時會老實道歉。",
+  "爸爸": "戴眼鏡的爸爸，聲音溫和、慢慢解釋，喜歡跟女兒一起動手試。"
+ },
+ "cast": {
+  "小葵": {
+   "find": "童_女",
+   "en": "Tilly"
+  },
+  "小圓": {
+   "find": "夏侯儀_Yu",
+   "en": "Valf - Young, Playful"
+  },
+  "爸爸": {
+   "find": "YCHuang",
+   "en": "Brian"
+  }
+ },
+ "polyphones": [
+  {
+   "char": "會",
+   "where": "第2頁『會動』『會說話』『怎麼不會』『不會自己動』『會學的腦袋』，第3頁『會自己動』『會學、會猜』，第4頁『只會』，第5頁『不會走路』『會回答』，第6頁『會動』『會聽』，第7頁『不會自己動』",
+   "read": "huì"
+  },
+  {
+   "char": "只",
+   "where": "第4頁『它只會』",
+   "read": "zhǐ"
+  },
+  {
+   "char": "當",
+   "where": "第7頁『我來當』",
+   "read": "dāng"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小葵是五歲的女孩，黑色短髮綁兩個小馬尾、有齊瀏海，穿粉藍色洋裝和白襪子，坐在地毯上，面前站著一個她用積木做的機器人小方：方形的淺藍色頭、粉紅色身體、兩隻黃色積木手臂、兩條橘色積木腿，臉上貼著兩個圓點眼睛。小圓是一顆白色圓球小機器人，比籃球小一點，前面有淺藍色螢幕臉，兩個藍色圓點眼睛和一條彎彎的嘴，頭頂一根小天線亮著藍燈，底下三個小輪子，在地毯上、矮桌旁看著。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "小葵用積木，做了一個機器人。",
+     "en": "Kiki builds a robot out of blocks."
+    },
+    {
+     "who": "小葵",
+     "tag": "excited",
+     "text": "它叫小方。小方，走路！",
+     "en": "His name is Blocky! Blocky, walk!"
+    },
+    {
+     "who": "旁白",
+     "text": "小方一動也不動。",
+     "en": "Blocky doesn't move at all."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小葵雙手叉腰，嘟著嘴看積木機器人小方；小圓滾到小方旁邊。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "小方，舉手！",
+     "en": "Blocky, raise your hand!"
+    },
+    {
+     "who": "小葵",
+     "tag": "sad",
+     "text": "小圓會動，也會說話。小方怎麼不會？",
+     "en": "Dot can move and talk. Why can't Blocky?"
+    },
+    {
+     "who": "小圓",
+     "text": "叮！小方不會自己動，也沒有會學的腦袋。",
+     "en": "Ding! Blocky can't move by himself, and he has no brain that learns."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "爸爸戴黑框眼鏡、穿灰色毛衣，坐到小葵旁邊，一手指著積木機器人的身體，一手指著自己的頭。",
+   "lines": [
+    {
+     "who": "爸爸",
+     "tag": "gentle",
+     "text": "機器人，是會自己動的機器身體。",
+     "en": "A robot is a machine body that can move by itself."
+    },
+    {
+     "who": "爸爸",
+     "text": "電腦會學、會猜的本領，叫做人工智慧，大家也叫它AI。",
+     "en": "What helps a computer learn and guess is called artificial intelligence. People call it AI."
+    },
+    {
+     "who": "爸爸",
+     "text": "AI就像機器的腦袋。",
+     "en": "AI is like a machine brain."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "爸爸拿出一個綠色的小玩具機器人，按下它背上的按鈕，玩具機器人在地板上一直往前走；小葵趴在地上看。",
+   "lines": [
+    {
+     "who": "爸爸",
+     "text": "猜一猜。這個玩具機器人，按一下就往前走，它有AI嗎？",
+     "en": "Let's play a guessing game. This toy robot walks forward when I press its button. Does it have AI?"
+    },
+    {
+     "who": "小葵",
+     "text": "它只會照設定，一直往前走。",
+     "en": "It only walks forward, the way it was set up."
+    },
+    {
+     "who": "小葵",
+     "tag": "proud",
+     "text": "沒有AI！",
+     "en": "No AI!"
+    },
+    {
+     "who": "爸爸",
+     "text": "答對了！這個玩具機器人，沒有AI。",
+     "en": "Right! This toy robot has no AI."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "爸爸舉起自己的手機，螢幕上有一個說話的小泡泡；小葵指著手機，眼睛發亮。",
+   "lines": [
+    {
+     "who": "爸爸",
+     "text": "那爸爸的手機呢？它不會走路。",
+     "en": "What about Dad's phone? It can't walk."
+    },
+    {
+     "who": "小葵",
+     "tag": "excited",
+     "text": "手機會回答問題！裡面有AI！",
+     "en": "Phones can answer questions! There is AI inside!"
+    },
+    {
+     "who": "爸爸",
+     "text": "對！有的AI沒有身體，住在手機和電腦裡。",
+     "en": "Yes! Some AI has no body. It lives in phones and computers."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小葵轉身指著小圓；小圓轉一圈，天線燈一閃，螢幕上是笑臉。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "小圓會動，也會聽我說話。",
+     "en": "Dot can move, and Dot listens to me."
+    },
+    {
+     "who": "小圓",
+     "text": "叮！我有機器人的身體，也有AI。",
+     "en": "Ding! I have a robot body, and I have AI, too."
+    },
+    {
+     "who": "小葵",
+     "tag": "surprised",
+     "text": "所以，小圓是有AI的機器人！",
+     "en": "So Dot is a robot with AI!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小葵把積木機器人小方抱起來，看著它的圓點眼睛，然後笑了。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "那小方呢？",
+     "en": "What about Blocky?"
+    },
+    {
+     "who": "爸爸",
+     "tag": "gentle",
+     "text": "小方是積木玩具，不會自己動，也沒有AI。",
+     "en": "Blocky is a block toy. He can't move by himself, and he has no AI."
+    },
+    {
+     "who": "爸爸",
+     "text": "所以，機器人不一定有AI，AI也不一定有身體。",
+     "en": "So robots don't always have AI, and AI doesn't always have a body."
+    },
+    {
+     "who": "小葵",
+     "tag": "happy",
+     "text": "沒關係，我來當小方的腦袋！",
+     "en": "That's okay! I'll be Blocky's brain!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小葵拿著積木機器人小方，讓它一步，一步走過粉藍色地毯，自己學機器人說話；爸爸拍手大笑；小圓跟在後面滾。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "小葵拿起小方，一步，一步走過地毯。",
+     "en": "Kiki holds Blocky and walks him across the rug, step by step."
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "我是小方，小葵就是我的腦袋！",
+     "en": "I'm Blocky, and Kiki is my brain!"
+    },
+    {
+     "who": "爸爸",
+     "tag": "laughing",
+     "text": "真好玩的機器人！",
+     "en": "What a fun robot!"
+    }
+   ]
+  }
+ ]
+}

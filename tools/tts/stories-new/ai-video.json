@@ -1,0 +1,234 @@
+{
+ "id": "ai-video",
+ "title": "再看一個就好",
+ "title_en": "Just One More",
+ "size": "短",
+ "roles": {
+  "小葵": "五歲的小女孩，聲音清亮、好奇，愛問問題，發現破綻時會咯咯笑，認真起來很有主見。",
+  "小圓": "爸爸帶回家的 AI 小機器人，說話前先「叮」一聲，口氣輕快、有一點呆萌，說錯時會老實道歉。"
+ },
+ "cast": {
+  "小葵": {
+   "find": "童_女",
+   "en": "Tilly"
+  },
+  "小圓": {
+   "find": "夏侯儀_Yu",
+   "en": "Valf - Young, Playful"
+  }
+ },
+ "polyphones": [
+  {
+   "char": "會",
+   "where": "第5頁『會猜』",
+   "read": "huì"
+  },
+  {
+   "char": "尾",
+   "where": "第2頁『尾巴』",
+   "read": "wěi"
+  },
+  {
+   "char": "興",
+   "where": "第7頁『高興』",
+   "read": "xìng"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "小葵家的客廳，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。下午的陽光照進窗戶。",
+   "act": "小葵是五歲的女孩，黑色短髮綁兩個小馬尾、有齊瀏海，穿粉藍色洋裝和白襪子，坐在沙發上，抱著平板電腦，看小狗的影片。黑貓煤球全身黑毛、黃眼睛，脖子上繫著一個紅色小鈴鐺，咬著一顆粉紅色的小球，坐在沙發下。小圓是一顆白色圓球小機器人，比籃球小一點，前面有淺藍色螢幕臉，兩個藍色圓點眼睛和一條彎彎的嘴，頭頂一根小天線亮著藍燈，底下三個小輪子，在矮桌上。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "小葵在平板上，看小狗的影片。",
+     "en": "Kiki watches a puppy video on the tablet."
+    },
+    {
+     "who": "旁白",
+     "text": "影片看完了。螢幕上跳出：下一個影片，三，二，一！",
+     "en": "The video ends. The screen says, \"Next video in three, two, one!\""
+    },
+    {
+     "who": "小葵",
+     "tag": "excited",
+     "text": "再看一個就好！",
+     "en": "Just one more!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。陽光斜了一點。",
+   "act": "平板上，一隻小狗在追自己的尾巴；小葵笑得前後搖。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "一隻小狗，在追自己的尾巴，真好笑。",
+     "en": "A puppy chases its own tail. So funny!"
+    },
+    {
+     "who": "旁白",
+     "text": "小葵笑出聲來。",
+     "en": "Kiki laughs out loud."
+    },
+    {
+     "who": "旁白",
+     "text": "下一個影片，三，二，一！",
+     "en": "Next video in three, two, one!"
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "再看一個就好！",
+     "en": "Just one more!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。窗外的天空變成橘色。",
+   "act": "煤球把粉紅色小球放在小葵腳邊，抬頭看她；小葵眼睛盯著平板，沒有看煤球。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "窗外的太陽，快要下山了。",
+     "en": "Outside, the sun is going down."
+    },
+    {
+     "who": "旁白",
+     "text": "黑貓煤球把小球，放在小葵的腳邊。",
+     "en": "Pepper, the black cat, drops her ball at Kiki's feet."
+    },
+    {
+     "who": "旁白",
+     "text": "煤球小聲叫：喵？",
+     "en": "Pepper says softly, \"Meow?\""
+    },
+    {
+     "who": "旁白",
+     "text": "可是，小葵的眼睛，一直看著平板。",
+     "en": "But Kiki's eyes stay on the tablet."
+    },
+    {
+     "who": "小葵",
+     "text": "等一下，再看一個就好！",
+     "en": "Wait, just one more!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。窗外的太陽快要下山了。",
+   "act": "小葵揉揉眼睛，有點累；小圓的天線燈亮起來，螢幕臉看著她。",
+   "lines": [
+    {
+     "who": "小葵",
+     "tag": "sleepy",
+     "text": "我的眼睛好酸。",
+     "en": "My eyes feel tired."
+    },
+    {
+     "who": "小圓",
+     "text": "叮！小葵，妳已經看了好多個了。",
+     "en": "Ding! Kiki, you've watched lots of videos."
+    },
+    {
+     "who": "小葵",
+     "text": "可是，下一個一直跑出來呀！",
+     "en": "But the next one keeps popping up!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。窗外的太陽快要下山了。",
+   "act": "小圓的螢幕上畫著一長排影片，一個接一個；小葵抱著平板，認真聽。",
+   "lines": [
+    {
+     "who": "小圓",
+     "text": "叮！影片網站裡，也有人工智慧，大家也叫它AI。",
+     "en": "Ding! Video sites use artificial intelligence, also called AI."
+    },
+    {
+     "who": "小圓",
+     "text": "AI會猜妳喜歡什麼，幫忙挑下一個影片。",
+     "en": "The AI guesses what you like and helps pick the next video."
+    },
+    {
+     "who": "小圓",
+     "text": "影片一個接一個播，讓妳一直看下去。",
+     "en": "The videos play one after another, so you keep on watching."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。窗外的太陽快要下山了。",
+   "act": "小葵把平板放在腿上，伸出手；煤球叼起地上的小球，跳上沙發，放下球，再用頭推到她手邊。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "那什麼時候停下來，是誰決定的？",
+     "en": "Then who decides when to stop?"
+    },
+    {
+     "who": "小圓",
+     "text": "叮！是妳自己決定。也可以請大人幫忙。",
+     "en": "Ding! You decide. A grown-up can help, too."
+    },
+    {
+     "who": "旁白",
+     "text": "煤球用頭，把小球推到小葵手邊。",
+     "en": "Pepper nudges the ball to Kiki's hand with her head."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。窗外的太陽快要下山了。",
+   "act": "小葵按下平板的按鈕，螢幕黑了，把平板放到矮桌上；煤球開心地站起來。",
+   "lines": [
+    {
+     "who": "小葵",
+     "tag": "proud",
+     "text": "我決定，現在關掉！",
+     "en": "I decide. I'm turning it off now!"
+    },
+    {
+     "who": "旁白",
+     "text": "小葵按下按鈕，螢幕黑了。",
+     "en": "Kiki presses the button, and the screen goes dark."
+    },
+    {
+     "who": "旁白",
+     "text": "煤球高興地站起來，喵了一聲。",
+     "en": "Pepper stands up and gives a happy meow."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。燈亮了，窗外天黑了。",
+   "act": "小葵坐在地毯上，把粉紅色小球滾給煤球，煤球撲過去；小圓在旁邊，螢幕上是笑臉。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "窗外，天已經黑了。",
+     "en": "Outside, it is dark now."
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "跟真的煤球玩，真開心！",
+     "en": "Playing with real Pepper is so much fun!"
+    },
+    {
+     "who": "小圓",
+     "tag": "happy",
+     "text": "叮！下一個遊戲，三，二，一！",
+     "en": "Ding! Next game in three, two, one!"
+    },
+    {
+     "who": "小葵",
+     "tag": "happy",
+     "text": "這個遊戲，我要玩很久！",
+     "en": "I'm going to play this game for a long time!"
+    }
+   ]
+  }
+ ]
+}

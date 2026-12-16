@@ -1,0 +1,313 @@
+{
+ "id": "ai-steps",
+ "title": "爸爸機器人",
+ "title_en": "Robot Dad",
+ "size": "中",
+ "roles": {
+  "小葵": "五歲的小女孩，聲音清亮、好奇，愛問問題，發現破綻時會咯咯笑，認真起來很有主見。",
+  "小圓": "爸爸帶回家的 AI 小機器人，說話前先「叮」一聲，口氣輕快、有一點呆萌，說錯時會老實道歉。",
+  "爸爸": "戴眼鏡的爸爸，聲音溫和、慢慢解釋，喜歡跟女兒一起動手試。"
+ },
+ "cast": {
+  "小葵": {
+   "find": "童_女",
+   "en": "Tilly"
+  },
+  "小圓": {
+   "find": "夏侯儀_Yu",
+   "en": "Valf - Young, Playful"
+  },
+  "爸爸": {
+   "find": "YCHuang",
+   "en": "Brian"
+  }
+ },
+ "polyphones": [
+  {
+   "char": "會",
+   "where": "第2頁『只會照』",
+   "read": "huì"
+  },
+  {
+   "char": "只",
+   "where": "第2頁『我只會照』",
+   "read": "zhǐ"
+  },
+  {
+   "char": "當",
+   "where": "第2頁『爸爸來當』",
+   "read": "dāng"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。靠牆一張米白色沙發，積木盒裡有三角形的屋頂積木。",
+   "act": "小葵是五歲的女孩，黑色短髮綁兩個小馬尾、有齊瀏海，穿粉藍色洋裝和白襪子，坐在地毯上，打開一盒新積木，手上拿著一本說明書，書上一格一格畫著步驟 1、2、3。小圓是一顆白色圓球小機器人，比籃球小一點，前面有淺藍色螢幕臉，兩個藍色圓點眼睛和一條彎彎的嘴，頭頂一根小天線亮著藍燈，底下三個小輪子，在矮桌上。爸爸戴黑框眼鏡、穿灰色毛衣，坐在沙發上看著她。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "小葵有一盒新積木，裡面有一本說明書。",
+     "en": "Kiki has a new box of blocks. Inside is an instruction book."
+    },
+    {
+     "who": "小葵",
+     "text": "說明書上，一步，一步，畫著怎麼蓋。",
+     "en": "The book shows how to build it, step by step."
+    },
+    {
+     "who": "小圓",
+     "text": "叮！我是小圓。我身體裡有人工智慧，大家也叫它AI。",
+     "en": "Ding! I'm Dot. Inside me is artificial intelligence, also called AI."
+    },
+    {
+     "who": "小圓",
+     "text": "指令就像給電腦的說明書。電腦照指令，一步，一步做。",
+     "en": "Instructions are like a guide for a computer. It follows them one step at a time."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。靠牆一張米白色沙發，積木盒裡有三角形的屋頂積木。",
+   "act": "爸爸戴黑框眼鏡、穿灰色毛衣，站起來，兩手僵直地伸在前面，像機器人一樣一頓一頓地走過來；小葵拍手大笑。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "爸爸站起來，學機器人走路。",
+     "en": "Dad stands up and walks like a robot."
+    },
+    {
+     "who": "爸爸",
+     "tag": "excited",
+     "text": "爸爸來當機器人，小葵來下指令！",
+     "en": "I'll be the robot, and you give the instructions!"
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "好！爸爸機器人，開始！",
+     "en": "Okay! Robot Dad, start!"
+    },
+    {
+     "who": "爸爸",
+     "text": "收到！我是爸爸機器人。我只會照妳說的話做。",
+     "en": "Got it! I am Robot Dad. I only do exactly what you say."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。靠牆一張米白色沙發，積木盒裡有三角形的屋頂積木。",
+   "act": "爸爸機器人把一塊紅色積木放在自己的頭頂上，一隻手還按著它，表情很認真；小葵笑倒在地毯上。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "把紅色積木，放上去！",
+     "en": "Put the red block on!"
+    },
+    {
+     "who": "旁白",
+     "text": "爸爸機器人，把紅色積木，放在自己的頭上。",
+     "en": "Robot Dad puts the red block on top of his own head."
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "不是頭上啦！",
+     "en": "Not on your head!"
+    },
+    {
+     "who": "爸爸",
+     "text": "收到！可是妳沒有說，要放在哪裡。",
+     "en": "Got it! But you didn't say where to put it."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。靠牆一張米白色沙發，積木盒裡有三角形的屋頂積木。",
+   "act": "地毯上有一塊藍色積木；爸爸機器人拿著紅色積木，停在藍色積木上方，一動也不動；小葵瞪大眼睛。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "把紅色積木，拿到藍色積木上面！",
+     "en": "Move the red block over the blue block!"
+    },
+    {
+     "who": "旁白",
+     "text": "爸爸機器人拿著紅色積木，停在藍色積木上面，一直不放手。",
+     "en": "Robot Dad holds the red block over the blue block, and he doesn't let go."
+    },
+    {
+     "who": "小葵",
+     "text": "爸爸，你怎麼不放下去？",
+     "en": "Dad, why don't you put it down?"
+    },
+    {
+     "who": "爸爸",
+     "text": "收到！妳沒有說，要放手。",
+     "en": "Got it! You didn't say to let go."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。靠牆一張米白色沙發，積木盒裡有三角形的屋頂積木。",
+   "act": "紅色積木接在藍色積木上面；小葵舉起雙手歡呼；小圓的螢幕上出現一個打勾。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "先對齊，放下去，再按緊！",
+     "en": "Line it up, put it down, then press it into place!"
+    },
+    {
+     "who": "旁白",
+     "text": "成功了！紅色積木，接在藍色積木上了。",
+     "en": "Yes! The red block clicks onto the blue block."
+    },
+    {
+     "who": "小葵",
+     "tag": "proud",
+     "text": "說清楚，一步，一步來！",
+     "en": "Say it clearly, one step at a time!"
+    },
+    {
+     "who": "小圓",
+     "text": "叮！指令要說清楚，做完也要檢查，對不對。",
+     "en": "Ding! Give clear instructions, then check if it's right."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。靠牆一張米白色沙發，積木盒裡有三角形的屋頂積木。",
+   "act": "小葵趴在地上，用蠟筆在白紙上畫自己的說明書，一格比一格多：第一格畫左右兩面藍色的牆，第二格加上前後兩面紅色的牆，第三格加上三角形屋頂；三格都沒有門。",
+   "lines": [
+    {
+     "who": "小葵",
+     "tag": "excited",
+     "text": "我來畫說明書！請爸爸機器人蓋小屋。",
+     "en": "I'll draw my own instructions so Robot Dad can build a little house!"
+    },
+    {
+     "who": "旁白",
+     "text": "第一步，藍色積木。第二步，紅色積木。第三步，屋頂。",
+     "en": "Step one, blue blocks. Step two, red blocks. Step three, the roof."
+    },
+    {
+     "who": "爸爸",
+     "text": "收到！爸爸機器人，準備好了！",
+     "en": "Got it! Robot Dad is ready!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。靠牆一張米白色沙發，積木盒裡有三角形的屋頂積木。",
+   "act": "爸爸機器人照著小葵的說明書，蓋好一間積木小屋，左右兩面是藍色的牆，前後兩面是紅色的牆，上面是三角形屋頂，四面都是牆，沒有門；小葵歪著頭看。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "爸爸機器人照著說明書，一步，一步，蓋好了小屋。",
+     "en": "Robot Dad follows the instructions, step by step, and builds the house."
+    },
+    {
+     "who": "小葵",
+     "tag": "surprised",
+     "text": "咦，小屋怎麼沒有門？",
+     "en": "Huh? Why doesn't the house have a door?"
+    },
+    {
+     "who": "爸爸",
+     "text": "收到！說明書上，沒有畫門。",
+     "en": "Got it! There is no door in the instructions."
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "我忘了畫門！",
+     "en": "I forgot to draw the door!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。靠牆一張米白色沙發，積木盒裡有三角形的屋頂積木。",
+   "act": "小葵拿著蠟筆，在說明書第二格的紅色前牆上補畫一扇小門，也在第三格完成圖的同一個位置補上門；小圓靠過來看。",
+   "lines": [
+    {
+     "who": "小圓",
+     "text": "叮！說明書沒有畫門，小屋就沒有門。電腦的指令，也是這樣。",
+     "en": "Ding! The instructions left out the door, so the house has no door. Computer instructions work the same way."
+    },
+    {
+     "who": "小葵",
+     "tag": "proud",
+     "text": "我在第二步，加上門！",
+     "en": "I'll add a door in step two!"
+    },
+    {
+     "who": "爸爸",
+     "text": "收到！我照新的說明書，再蓋一次。",
+     "en": "Got it! I'll follow the new instructions and build it again."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。靠牆一張米白色沙發，積木盒裡有三角形的屋頂積木。",
+   "act": "積木小屋重新蓋好，前面紅色的牆上有一扇小門；黑貓煤球全身黑毛、黃眼睛，脖子上繫著一個紅色小鈴鐺，把頭湊到小門前面聞一聞；小葵拍手。爸爸機器人躺到沙發上，眼睛閉起來。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "這一次，小屋有門了。黑貓煤球把頭湊過去，聞一聞。",
+     "en": "This time, the house has a door. Pepper the cat pokes her nose in and sniffs."
+    },
+    {
+     "who": "小葵",
+     "tag": "happy",
+     "text": "爸爸機器人，謝謝你！",
+     "en": "Thank you, Robot Dad!"
+    },
+    {
+     "who": "爸爸",
+     "tag": "sleepy",
+     "text": "收到。機器人，沒電了。",
+     "en": "Got it. Robot, out of power."
+    },
+    {
+     "who": "旁白",
+     "text": "爸爸機器人躺在沙發上，閉上眼睛。",
+     "en": "Robot Dad lies down on the sofa and closes his eyes."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。靠牆一張米白色沙發，積木盒裡有三角形的屋頂積木。",
+   "act": "小葵撲到沙發上搔爸爸的癢，爸爸笑著坐起來；小圓在旁邊，螢幕上是一個笑臉。",
+   "lines": [
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "我來幫爸爸機器人充電！",
+     "en": "I'll charge you up, Robot Dad!"
+    },
+    {
+     "who": "旁白",
+     "text": "小葵伸手，搔爸爸的癢。",
+     "en": "Kiki reaches out and tickles Dad."
+    },
+    {
+     "who": "爸爸",
+     "tag": "laughing",
+     "text": "好癢！爸爸變回來了！",
+     "en": "That tickles! Dad is back!"
+    },
+    {
+     "who": "小葵",
+     "tag": "proud",
+     "text": "說清楚，一步，一步來！",
+     "en": "Say it clearly, one step at a time!"
+    },
+    {
+     "who": "小圓",
+     "tag": "happy",
+     "text": "叮！說清楚，一步，一步來！",
+     "en": "Ding! Say it clearly, one step at a time!"
+    }
+   ]
+  }
+ ]
+}

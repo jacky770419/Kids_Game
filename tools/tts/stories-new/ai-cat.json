@@ -1,0 +1,366 @@
+{
+ "id": "ai-cat",
+ "title": "小圓認識貓咪",
+ "title_en": "Teaching Dot About Cats",
+ "size": "中",
+ "roles": {
+  "小葵": "五歲的小女孩，聲音清亮、好奇，愛問問題，發現破綻時會咯咯笑，認真起來很有主見。",
+  "小圓": "爸爸帶回家的 AI 小機器人，說話前先「叮」一聲，口氣輕快、有一點呆萌，說錯時會老實道歉。",
+  "爸爸": "戴眼鏡的爸爸，聲音溫和、慢慢解釋，喜歡跟女兒一起動手試。"
+ },
+ "cast": {
+  "小葵": {
+   "find": "童_女",
+   "en": "Tilly"
+  },
+  "小圓": {
+   "find": "夏侯儀_Yu",
+   "en": "Valf - Young, Playful"
+  },
+  "爸爸": {
+   "find": "YCHuang",
+   "en": "Brian"
+  }
+ },
+ "polyphones": [
+  {
+   "char": "會",
+   "where": "第1頁『會學東西』，第4頁『拖鞋會走路嗎』『會走路的黑色毛球』，第6頁『怎麼會認錯』，第11頁『就會學得』",
+   "read": "huì"
+  },
+  {
+   "char": "為",
+   "where": "第6頁『它以為』",
+   "read": "wéi"
+  },
+  {
+   "char": "得",
+   "where": "第11頁『學得越好』",
+   "read": "de"
+  },
+  {
+   "char": "教",
+   "where": "第2頁『我們來教小圓』",
+   "read": "jiāo"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。矮桌上有一個打開的紙箱。",
+   "act": "小葵是五歲的女孩，黑色短髮綁兩個小馬尾、有齊瀏海，穿粉藍色洋裝和白襪子。爸爸戴黑框眼鏡、穿灰色毛衣，從紙箱裡捧出小機器人小圓：小圓是一顆白色圓球小機器人，比籃球小一點，前面有淺藍色螢幕臉，兩個藍色圓點眼睛和一條彎彎的嘴，頭頂一根小天線亮著藍燈，底下三個小輪子。小葵睜大眼睛，雙手貼在臉頰上。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "小葵的爸爸，帶回家一個小機器人。",
+     "en": "Kiki's dad brings home a little robot."
+    },
+    {
+     "who": "小圓",
+     "tag": "happy",
+     "text": "叮！我是小圓，我是AI機器人。",
+     "en": "Ding! I'm Dot. I'm an AI robot."
+    },
+    {
+     "who": "小葵",
+     "tag": "surprised",
+     "text": "AI是什麼呀？",
+     "en": "What's AI?"
+    },
+    {
+     "who": "爸爸",
+     "tag": "gentle",
+     "text": "人做出來、會學東西的電腦，叫做人工智慧，大家也叫它AI。",
+     "en": "AI is a computer that people made, and it can learn."
+    },
+    {
+     "who": "爸爸",
+     "text": "它看好多例子，就能學會新東西。",
+     "en": "It looks at lots of examples to learn new things."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小葵坐在地毯上，翻開一本動物圖畫書，書上三隻橘色的貓；小圓滾到書前面，天線上的藍燈一閃一閃。爸爸坐在旁邊。",
+   "lines": [
+    {
+     "who": "小葵",
+     "tag": "excited",
+     "text": "我們來教小圓認識貓！",
+     "en": "Let's teach Dot about cats!"
+    },
+    {
+     "who": "旁白",
+     "text": "她翻開圖畫書。一隻橘色的貓，又一隻橘色的貓，再一隻橘色的貓。",
+     "en": "She opens her picture book. An orange cat. Another orange cat. One more orange cat."
+    },
+    {
+     "who": "旁白",
+     "text": "小圓認真看著圖畫，天線閃著藍光。",
+     "en": "Dot looks carefully at the pictures. Its antenna glows blue."
+    },
+    {
+     "who": "小圓",
+     "text": "叮！我學會了。這是貓！",
+     "en": "Ding! I've got it. This is a cat!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小葵指著書上的橘貓考小圓，小圓的螢幕上出現一個綠色打勾；小葵拍手。客廳門口，有一條黑色的尾巴探進來。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "小圓，這是什麼？",
+     "en": "Dot, what's this?"
+    },
+    {
+     "who": "小圓",
+     "tag": "proud",
+     "text": "叮！這是貓！",
+     "en": "Ding! It's a cat!"
+    },
+    {
+     "who": "小葵",
+     "tag": "happy",
+     "text": "答對了！",
+     "en": "That's right!"
+    },
+    {
+     "who": "旁白",
+     "text": "這時候，有一個黑色的東西，走進了客廳。",
+     "en": "Just then, something black walks into the living room."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "黑貓煤球全身黑毛、黃眼睛，脖子上繫著一個紅色小鈴鐺，坐在小圓前面舔爪子；小圓的螢幕上出現一隻黑色拖鞋的小圖，眼睛很有自信地彎彎的；小葵蹲在旁邊，忍著笑。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "是家裡的黑貓，煤球。",
+     "en": "It's Pepper, Kiki's black cat."
+    },
+    {
+     "who": "小葵",
+     "text": "小圓，這是什麼？",
+     "en": "Dot, what's this?"
+    },
+    {
+     "who": "小圓",
+     "text": "叮！這不是貓。這是一隻黑色的拖鞋。",
+     "en": "Ding! That's not a cat. That's a black slipper."
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "拖鞋會走路嗎？",
+     "en": "Can a slipper walk?"
+    },
+    {
+     "who": "小圓",
+     "text": "叮！那，這是一顆會走路的黑色毛球。",
+     "en": "Ding! Then it's a fuzzy black ball that walks."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。沙發上有一顆橘色的圓抱枕，兩個角尖尖的，像兩隻耳朵。",
+   "act": "小圓滾到沙發旁，對著橘色抱枕，螢幕眼睛發亮；小葵笑倒在地毯上；煤球坐在一邊看。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "小圓滾呀滾，滾到沙發旁邊。",
+     "en": "Dot rolls and rolls, all the way to the sofa."
+    },
+    {
+     "who": "小圓",
+     "tag": "excited",
+     "text": "叮！這是貓！一隻好大的貓！",
+     "en": "Ding! A cat! A really big cat!"
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "那是橘色的抱枕啦！",
+     "en": "That's an orange pillow!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "爸爸蹲下來，手裡拿著那本圖畫書，指著三隻橘貓；小葵歪著頭，手指放在下巴上想；小圓停在沙發旁的橘色抱枕邊，螢幕臉露出不好意思的表情。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "小圓怎麼會認錯呢？",
+     "en": "How did Dot get it wrong?"
+    },
+    {
+     "who": "爸爸",
+     "tag": "gentle",
+     "text": "我們給小圓看的貓，全都是橘色的。",
+     "en": "All the cats we showed Dot were orange."
+    },
+    {
+     "who": "爸爸",
+     "text": "AI，是照它看過的例子來猜的。",
+     "en": "AI guesses from the examples it has seen."
+    },
+    {
+     "who": "爸爸",
+     "text": "所以它以為，橘色的東西就是貓。",
+     "en": "So it thinks orange things are cats."
+    },
+    {
+     "who": "小葵",
+     "tag": "surprised",
+     "text": "原來，不能只給它看橘色的貓！",
+     "en": "Oh! Dot needs to see more than orange cats!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小葵趴在地上用蠟筆畫畫，旁邊一張一張排著她畫的貓：白貓、灰色條紋貓、有花點的貓、毛很蓬的大貓、小小的小貓；小圓的天線燈亮著，認真看。",
+   "lines": [
+    {
+     "who": "小葵",
+     "tag": "excited",
+     "text": "我來畫好多貓給小圓看！",
+     "en": "I'll draw lots of cats for Dot!"
+    },
+    {
+     "who": "旁白",
+     "text": "白色的貓，灰色的貓，有斑點的貓，毛很蓬鬆的貓。",
+     "en": "White cats, gray cats, spotty cats, fluffy cats."
+    },
+    {
+     "who": "小圓",
+     "text": "叮！這也是貓。那個，也是貓。",
+     "en": "Ding! That's a cat, too. And that one's a cat, too."
+    },
+    {
+     "who": "小圓",
+     "tag": "surprised",
+     "text": "叮！原來，貓有好多顏色！",
+     "en": "Ding! Cats come in lots of colors!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小葵一手舉起橘色抱枕，一手舉起一張畫著橘子的畫，搖搖頭；小圓的螢幕上出現一個紅色打叉。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "我們也要告訴小圓，什麼不是貓。",
+     "en": "We need to show Dot what's not a cat, too."
+    },
+    {
+     "who": "旁白",
+     "text": "小葵舉起抱枕，又舉起一張橘子的畫。",
+     "en": "Kiki holds up the pillow, then a drawing of an orange."
+    },
+    {
+     "who": "小圓",
+     "text": "叮！抱枕不是貓。橘子也不是貓。",
+     "en": "Ding! A pillow is not a cat. An orange is not a cat, either."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "煤球走回來，在地毯上伸了一個大懶腰；小圓慢慢靠近，螢幕眼睛眨呀眨；小葵雙手握拳，緊張地等答案。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "煤球又走過來，伸了一個大懶腰。",
+     "en": "Pepper comes back and gives a big stretch."
+    },
+    {
+     "who": "小葵",
+     "text": "小圓，這是什麼？",
+     "en": "Dot, what's this?"
+    },
+    {
+     "who": "小圓",
+     "text": "叮，讓我想一想。",
+     "en": "Ding. Let me think."
+    },
+    {
+     "who": "小圓",
+     "tag": "happy",
+     "text": "這是貓！一隻黑色的貓！",
+     "en": "It's a cat! A black cat!"
+    },
+    {
+     "who": "旁白",
+     "text": "煤球說：喵！",
+     "en": "Pepper says, \"Meow!\""
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小葵戴上粉紅色的貓耳朵髮箍，雙手學貓爪，對著小圓喵喵叫；爸爸在旁邊笑；小圓的螢幕上一個大問號。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "小葵戴上貓耳朵，學貓叫。",
+     "en": "Kiki puts on cat ears and meows like a cat."
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "喵！小圓，這是什麼？",
+     "en": "Meow! Dot, what's this?"
+    },
+    {
+     "who": "小圓",
+     "tag": "surprised",
+     "text": "叮！這是，一隻好大的貓？",
+     "en": "Ding! It's... a very big cat?"
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "不對！是小葵啦！",
+     "en": "No! It's me, Kiki!"
+    },
+    {
+     "who": "爸爸",
+     "tag": "laughing",
+     "text": "貓耳朵，騙到小圓了！",
+     "en": "The cat ears fooled Dot!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，晚上，淺藍色的牆、木頭地板，窗外天黑，暖黃色的燈亮著。",
+   "act": "小葵把畫的貓一張一張貼在牆上，排成一排；小圓在牆下抬頭看；煤球縮成一團，睡在畫的下面。爸爸摸摸小葵的頭。",
+   "lines": [
+    {
+     "who": "爸爸",
+     "tag": "gentle",
+     "text": "小圓看的貓越多種，就會學得越好。",
+     "en": "The more kinds of cats Dot sees, the better it learns."
+    },
+    {
+     "who": "小葵",
+     "tag": "excited",
+     "text": "那我明天，畫小狗給它看！",
+     "en": "Then tomorrow I'll draw dogs for it!"
+    },
+    {
+     "who": "小圓",
+     "tag": "happy",
+     "text": "叮！我準備好了！",
+     "en": "Ding! I'm ready!"
+    }
+   ]
+  }
+ ]
+}

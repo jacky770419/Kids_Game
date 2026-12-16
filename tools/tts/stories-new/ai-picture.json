@@ -1,0 +1,337 @@
+{
+ "id": "ai-picture",
+ "title": "哪一張是AI畫的？",
+ "title_en": "Which One Did AI Make?",
+ "size": "中",
+ "roles": {
+  "小葵": "五歲的小女孩，聲音清亮、好奇，愛問問題，發現破綻時會咯咯笑，認真起來很有主見。",
+  "小圓": "爸爸帶回家的 AI 小機器人，說話前先「叮」一聲，口氣輕快、有一點呆萌，說錯時會老實道歉。",
+  "媽媽": "溫柔的媽媽，說話輕聲、帶著笑，會蹲下來跟小葵好好說。"
+ },
+ "cast": {
+  "小葵": {
+   "find": "童_女",
+   "en": "Tilly"
+  },
+  "小圓": {
+   "find": "夏侯儀_Yu",
+   "en": "Valf - Young, Playful"
+  },
+  "媽媽": {
+   "find": "Nydia",
+   "en": "Linda – Gentle Mom"
+  }
+ },
+ "polyphones": [
+  {
+   "char": "會",
+   "where": "第3頁『會畫錯』，第8頁『不會騎腳踏車』『不會發生』",
+   "read": "huì"
+  },
+  {
+   "char": "誰",
+   "where": "第10頁『這張是誰畫的呢』",
+   "read": "shéi"
+  },
+  {
+   "char": "當",
+   "where": "第3頁『我當小偵探』",
+   "read": "dāng"
+  },
+  {
+   "char": "為",
+   "where": "第10頁『因為小圓畫的公主』",
+   "read": "wèi"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。地毯上散著蠟筆和畫紙。",
+   "act": "小葵是五歲的女孩，黑色短髮綁兩個小馬尾、有齊瀏海，穿粉藍色洋裝和白襪子，坐在地毯上，對矮桌上的小圓說話。小圓是一顆白色圓球小機器人，比籃球小一點，前面有淺藍色螢幕臉，兩個藍色圓點眼睛和一條彎彎的嘴，頭頂一根小天線亮著藍燈，底下三個小輪子。小圓的螢幕臉變成一個小畫框，畫框裡出現穿粉藍色禮服、戴金色皇冠的公主。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "小圓是人工智慧，大家也叫它AI。它的螢幕，可以變出圖畫。",
+     "en": "Dot is an AI. Dot's screen can make pictures."
+    },
+    {
+     "who": "小葵",
+     "tag": "excited",
+     "text": "小圓，畫一個公主給我看！",
+     "en": "Dot, make me a princess picture!"
+    },
+    {
+     "who": "小圓",
+     "text": "叮！畫好了。",
+     "en": "Ding! Done."
+    },
+    {
+     "who": "旁白",
+     "text": "一下子，螢幕上就出現一個好漂亮的公主。",
+     "en": "In a flash, a beautiful princess appears on the screen."
+    },
+    {
+     "who": "小葵",
+     "tag": "surprised",
+     "text": "哇，好快！",
+     "en": "Wow, so fast!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小圓的螢幕上，是一個穿粉藍色禮服、戴金色皇冠的公主在揮手，揮手的那隻手有六根手指；小葵湊近看，伸出自己的手比一比，眉頭皺起來。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "好漂亮！咦，等一下。",
+     "en": "So pretty! Hey, wait a minute."
+    },
+    {
+     "who": "小葵",
+     "text": "公主的手，好奇怪喔。",
+     "en": "The princess's hand looks funny."
+    },
+    {
+     "who": "小葵",
+     "tag": "surprised",
+     "text": "一，二，三，四，五，六。公主有六根手指！",
+     "en": "One, two, three, four, five, six. The princess has six fingers!"
+    },
+    {
+     "who": "小圓",
+     "text": "叮！對不起，我畫錯了。",
+     "en": "Ding! Sorry. I made a mistake."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "媽媽綁馬尾，穿白色上衣和淺藍色牛仔褲，拿著平板電腦走過來，坐在小葵旁邊；小葵指著小圓的螢幕給媽媽看。",
+   "lines": [
+    {
+     "who": "媽媽",
+     "tag": "gentle",
+     "text": "AI畫圖好快，可是有時候，會畫錯一些地方。",
+     "en": "AI makes pictures fast. But sometimes it gets little things wrong."
+    },
+    {
+     "who": "旁白",
+     "text": "媽媽的平板裡，有小圓畫的圖，也有真的照片。",
+     "en": "Mom's tablet has some pictures Dot made, and some real photos."
+    },
+    {
+     "who": "媽媽",
+     "text": "我們來玩遊戲，找一找，哪一張是AI做的。",
+     "en": "Let's play a game: find the pictures AI made."
+    },
+    {
+     "who": "小葵",
+     "tag": "excited",
+     "text": "好！我當小偵探！",
+     "en": "Yes! I'll be the detective!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "媽媽拿著平板，小葵湊過去看。平板上是一張生日蛋糕的圖，蛋糕上插著一塊牌子，牌子上的字歪七扭八，看不出是什麼字；小葵瞇著眼睛看。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "第一張，是一個生日蛋糕。",
+     "en": "Picture one is a birthday cake."
+    },
+    {
+     "who": "小葵",
+     "text": "蛋糕上的字，歪七扭八，我看不懂。",
+     "en": "The letters on the cake are all squiggly. I can't read them."
+    },
+    {
+     "who": "小葵",
+     "tag": "excited",
+     "text": "字亂掉了，可能是AI做的！",
+     "en": "The letters are all mixed up. Maybe AI made this one!"
+    },
+    {
+     "who": "小圓",
+     "text": "叮！那是我畫的。",
+     "en": "Ding! I made that one."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "媽媽拿著平板，小葵湊過去看。平板上是一隻小白狗，毛亮得像塑膠，每根毛都一樣，後面的花長成奇怪的形狀；小葵把頭歪向一邊。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "第二張，是一隻小白狗。",
+     "en": "Picture two is a little white puppy."
+    },
+    {
+     "who": "小葵",
+     "text": "我又找到了！牠好亮，好像塑膠做的。",
+     "en": "Found another one! It's so shiny, like it's made of plastic."
+    },
+    {
+     "who": "小葵",
+     "text": "後面的花，形狀好奇怪。",
+     "en": "And the flowers behind it have strange shapes."
+    },
+    {
+     "who": "媽媽",
+     "text": "毛亮得像塑膠，也是一個線索。",
+     "en": "Fur that looks like shiny plastic can be a clue, too."
+    },
+    {
+     "who": "小圓",
+     "text": "叮！小狗也是我畫的。",
+     "en": "Ding! I made the puppy, too."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "媽媽拿著平板，小葵湊過去看。平板上是一張照片：去年的小葵，一樣是黑色短髮綁兩個小馬尾、齊瀏海，穿粉藍色上衣，在動物園吃冰淇淋，鼻子上沾了一大團白色冰淇淋，笑得眼睛瞇成一條線，後面有一隻長頸鹿；小葵指著照片大叫。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "第三張，是一個女孩，鼻子上有一大團冰淇淋。",
+     "en": "Picture three is a girl with a big blob of ice cream on her nose."
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "太好笑了！這一定是AI做的！",
+     "en": "That's so silly! AI must have made this one!"
+    },
+    {
+     "who": "媽媽",
+     "tag": "laughing",
+     "text": "不是喔，這是去年在動物園，我幫妳拍的照片！",
+     "en": "Nope! That's a photo I took of you at the zoo last year!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小葵看著自己的照片，雙手遮住嘴巴笑，臉紅紅的；媽媽摸摸她的頭。",
+   "lines": [
+    {
+     "who": "小葵",
+     "tag": "surprised",
+     "text": "是我！",
+     "en": "It's me!"
+    },
+    {
+     "who": "媽媽",
+     "tag": "gentle",
+     "text": "奇怪的照片，不一定是AI做的。",
+     "en": "A funny picture isn't always made by AI."
+    },
+    {
+     "who": "媽媽",
+     "text": "AI做的圖，也可能看起來很真。",
+     "en": "And AI pictures can look real, too."
+    },
+    {
+     "who": "媽媽",
+     "text": "看不出來的時候，就問大人：這是真的嗎？",
+     "en": "When you can't tell, ask a grown-up, \"Is this real?\""
+    },
+    {
+     "who": "小葵",
+     "tag": "happy",
+     "text": "好，看不出來，就問大人！",
+     "en": "Okay! When I can't tell, I'll ask a grown-up!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "媽媽拿著平板，小葵湊過去看。平板上是一隻戴太空帽的小貓，在月亮上騎腳踏車；小葵抱著肚子大笑。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "第四張，是一隻小貓，在月亮上騎腳踏車。",
+     "en": "Picture four is a kitten riding a bike on the moon."
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "小貓不會騎腳踏車，也不能去月亮！",
+     "en": "Kittens can't ride bikes. And they can't go to the moon!"
+    },
+    {
+     "who": "媽媽",
+     "text": "照片裡有不會發生的事，可能是AI做的。",
+     "en": "If a photo shows something that could never happen, AI might have made it."
+    },
+    {
+     "who": "小圓",
+     "text": "叮！小貓騎腳踏車，也是我畫的。",
+     "en": "Ding! I made the kitten on the bike, too."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。地毯上散著蠟筆和畫紙。",
+   "act": "小葵拿起蠟筆，在畫紙上畫一個公主，粉藍色的裙子；她一邊畫手指一邊算，畫了五根；小圓在旁邊看。",
+   "lines": [
+    {
+     "who": "小葵",
+     "tag": "proud",
+     "text": "換我來畫公主！一，二，三，四，五。五根手指！",
+     "en": "My turn to draw a princess! One, two, three, four, five. Five fingers!"
+    },
+    {
+     "who": "旁白",
+     "text": "小葵的公主，線條有一點歪，裙子也塗出了線外。",
+     "en": "Kiki's princess has wobbly lines, and she colors outside the lines on the dress."
+    },
+    {
+     "who": "旁白",
+     "text": "可是，這是小葵自己畫的。",
+     "en": "But Kiki drew it all by herself."
+    },
+    {
+     "who": "小圓",
+     "tag": "happy",
+     "text": "叮！好特別的公主。",
+     "en": "Ding! What a special princess."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "媽媽舉起小葵畫的公主，放在小圓的螢幕旁邊；小圓的螢幕上還是那張六根手指的公主，角落冒出一顆小愛心；小葵站在中間，抬頭挺胸。",
+   "lines": [
+    {
+     "who": "媽媽",
+     "tag": "happy",
+     "text": "這張是誰畫的呢？",
+     "en": "Who drew this picture?"
+    },
+    {
+     "who": "小葵",
+     "tag": "proud",
+     "text": "是我畫的！不是AI！",
+     "en": "I did! Not AI!"
+    },
+    {
+     "who": "小圓",
+     "tag": "happy",
+     "text": "叮！這一張，一定不是我畫的。",
+     "en": "Ding! This one isn't mine, for sure."
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "因為小圓畫的公主，有六根手指！",
+     "en": "Because Dot's princess has six fingers!"
+    }
+   ]
+  }
+ ]
+}

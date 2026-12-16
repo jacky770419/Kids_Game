@@ -1,0 +1,227 @@
+{
+ "id": "ai-idea",
+ "title": "小葵的積木城堡",
+ "title_en": "Kiki's Block Castle",
+ "size": "短",
+ "roles": {
+  "小葵": "五歲的小女孩，聲音清亮、好奇，愛問問題，發現破綻時會咯咯笑，認真起來很有主見。",
+  "小圓": "爸爸帶回家的 AI 小機器人，說話前先「叮」一聲，口氣輕快、有一點呆萌，說錯時會老實道歉。"
+ },
+ "cast": {
+  "小葵": {
+   "find": "童_女",
+   "en": "Tilly"
+  },
+  "小圓": {
+   "find": "夏侯儀_Yu",
+   "en": "Valf - Young, Playful"
+  }
+ },
+ "polyphones": [
+  {
+   "char": "倒",
+   "where": "第6頁『塔倒了』",
+   "read": "dǎo"
+  },
+  {
+   "char": "隻",
+   "where": "第3頁『一隻兔子騎士』",
+   "read": "zhī"
+  },
+  {
+   "char": "蓋",
+   "where": "第2頁『用積木蓋的』，第6頁『蓋起來』『再蓋一次』，第7頁『小心地蓋』『蓋好了』",
+   "read": "gài"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "小葵的房間，粉藍色的牆，地上有一大盒彩色積木和一盒蠟筆，旁邊一張矮桌。",
+   "act": "小葵是五歲的女孩，黑色短髮綁兩個小馬尾、有齊瀏海，穿粉藍色洋裝和白襪子，趴在地上，眼睛發亮，雙手在空中比劃。小圓是一顆白色圓球小機器人，比籃球小一點，前面有淺藍色螢幕臉，兩個藍色圓點眼睛和一條彎彎的嘴，頭頂一根小天線亮著藍燈，底下三個小輪子，停在矮桌旁的地板上。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "小圓是人工智慧，大家也叫它AI。小圓會畫圖。",
+     "en": "Dot is an AI, and Dot can draw pictures."
+    },
+    {
+     "who": "小葵",
+     "tag": "excited",
+     "text": "小圓，我想到一個城堡！",
+     "en": "Dot, I have an idea for a castle!"
+    },
+    {
+     "who": "小葵",
+     "text": "你可以畫給我看嗎？",
+     "en": "Can you draw it for me?"
+    },
+    {
+     "who": "小圓",
+     "text": "叮！好的。畫一個城堡。",
+     "en": "Ding! Okay. Drawing a castle."
+    }
+   ]
+  },
+  {
+   "scene": "同一個房間。",
+   "act": "小圓的螢幕上是一座灰色石頭城堡，門口站著一個拿劍的士兵；小葵搖頭，雙手叉腰。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "螢幕上，出現一座灰色的石頭城堡，門口站著士兵。",
+     "en": "A gray stone castle appears on the screen, with a soldier at the door."
+    },
+    {
+     "who": "小葵",
+     "text": "不對，不對！我的城堡，是用積木蓋的。",
+     "en": "No, no! My castle is made of blocks!"
+    },
+    {
+     "who": "小葵",
+     "tag": "excited",
+     "text": "粉紅色和淺藍色的積木！",
+     "en": "Pink and light blue blocks!"
+    }
+   ]
+  },
+  {
+   "scene": "同一個房間。",
+   "act": "小圓的螢幕上換成一座粉紅和淺藍色的積木城堡，門口還是站著拿劍的士兵；小葵歪著頭。",
+   "lines": [
+    {
+     "who": "小圓",
+     "text": "叮！畫好了。",
+     "en": "Ding! Done."
+    },
+    {
+     "who": "小葵",
+     "text": "不對，不對！守門的，是一隻兔子騎士。",
+     "en": "No, no! The guard is a bunny knight!"
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "牠拿的不是劍，是一根紅蘿蔔！",
+     "en": "He isn't holding a sword. He's holding a carrot!"
+    }
+   ]
+  },
+  {
+   "scene": "同一個房間。",
+   "act": "小圓的螢幕上，積木城堡門口換成一隻拿紅蘿蔔的白兔騎士，塔上接出一條彩虹滑梯，滑進咖啡色的巧克力布丁游泳池；小葵笑倒在地上。",
+   "lines": [
+    {
+     "who": "小葵",
+     "tag": "excited",
+     "text": "塔上有一條彩虹滑梯，滑下去，就是布丁游泳池！",
+     "en": "And a rainbow slide goes from the tower, right into a pudding pool!"
+    },
+    {
+     "who": "旁白",
+     "text": "小圓畫了一個布丁游泳池，是咖啡色的。",
+     "en": "Dot draws a pudding pool. It's brown."
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "不對，不對！是草莓布丁，粉紅色的！",
+     "en": "No, no! It's strawberry pudding. Pink!"
+    }
+   ]
+  },
+  {
+   "scene": "同一個房間。",
+   "act": "小圓的螢幕眼睛變成兩個小問號；小葵坐在地上，用蠟筆在白紙上畫城堡，紙上看得到粉紅色的塔、淺藍色的門、拿紅蘿蔔的兔子騎士，和滑進粉紅色草莓布丁池的彩虹滑梯。",
+   "lines": [
+    {
+     "who": "小圓",
+     "text": "叮！我是AI，可是小葵腦袋裡的城堡，我看不見。",
+     "en": "Ding! I'm an AI, but I can't see the castle inside your head."
+    },
+    {
+     "who": "小葵",
+     "tag": "excited",
+     "text": "那我自己畫！",
+     "en": "Then I'll draw it myself!"
+    },
+    {
+     "who": "旁白",
+     "text": "小葵拿起蠟筆，畫了起來。",
+     "en": "Kiki picks up her crayons and starts to draw."
+    },
+    {
+     "who": "旁白",
+     "text": "粉紅色的塔，淺藍色的門，拿紅蘿蔔的兔子騎士。",
+     "en": "A pink tower, a light blue door, and a bunny knight with a carrot."
+    },
+    {
+     "who": "旁白",
+     "text": "加上彩虹滑梯，滑進草莓布丁游泳池！",
+     "en": "And a rainbow slide, right into a strawberry pudding pool!"
+    }
+   ]
+  },
+  {
+   "scene": "同一個房間。",
+   "act": "小葵照著自己的畫，用粉紅和淺藍色積木蓋城堡；塔蓋到一半倒下來，積木散在地上，小葵嘟著嘴，又撿起積木。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "畫好了，小葵拿出積木，一塊又一塊，蓋起來。",
+     "en": "When the drawing is done, Kiki gets out her blocks and builds, one block at a time."
+    },
+    {
+     "who": "旁白",
+     "text": "咚！塔倒了。",
+     "en": "Crash! The tower falls down."
+    },
+    {
+     "who": "小葵",
+     "text": "沒關係，再蓋一次！",
+     "en": "That's okay. I'll build it again!"
+    }
+   ]
+  },
+  {
+   "scene": "同一個房間。",
+   "act": "積木城堡蓋好了，比小葵的膝蓋高一點，塔頂插著一面粉藍色小旗子，塔邊有一條彩虹色積木排成的滑梯，滑進粉紅色積木圍成的小池子；門口站著一隻小小的白色兔子玩偶，手上綁著一根積木紅蘿蔔；小葵拍手。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "這一次，小葵很小心地蓋。",
+     "en": "This time, Kiki builds very carefully."
+    },
+    {
+     "who": "小葵",
+     "tag": "proud",
+     "text": "蓋好了！",
+     "en": "Done!"
+    }
+   ]
+  },
+  {
+   "scene": "同一個房間。",
+   "act": "小葵站在積木城堡旁，手上舉著自己的畫；小圓滾到城堡前面，螢幕上一個大大的驚嘆號。",
+   "lines": [
+    {
+     "who": "小圓",
+     "tag": "surprised",
+     "text": "叮！這就是小葵的城堡！",
+     "en": "Ding! So this is Kiki's castle!"
+    },
+    {
+     "who": "小葵",
+     "tag": "proud",
+     "text": "對！是我自己想出來的！",
+     "en": "Yes! I thought it up all by myself!"
+    },
+    {
+     "who": "小圓",
+     "tag": "happy",
+     "text": "叮！下次，妳來畫，我來看。",
+     "en": "Ding! Next time, you draw, and I'll watch."
+    }
+   ]
+  }
+ ]
+}

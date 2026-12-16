@@ -1,0 +1,256 @@
+{
+ "id": "ai-feel",
+ "title": "小圓會冷嗎？",
+ "title_en": "Does Dot Get Cold?",
+ "size": "短",
+ "roles": {
+  "小葵": "五歲的小女孩，聲音清亮、好奇，愛問問題，發現破綻時會咯咯笑，認真起來很有主見。",
+  "小圓": "爸爸帶回家的 AI 小機器人，說話前先「叮」一聲，口氣輕快、有一點呆萌，說錯時會老實道歉。",
+  "媽媽": "溫柔的媽媽，說話輕聲、帶著笑，會蹲下來跟小葵好好說。"
+ },
+ "cast": {
+  "小葵": {
+   "find": "童_女",
+   "en": "Tilly"
+  },
+  "小圓": {
+   "find": "夏侯儀_Yu",
+   "en": "Valf - Young, Playful"
+  },
+  "媽媽": {
+   "find": "Nydia",
+   "en": "Linda – Gentle Mom"
+  }
+ },
+ "polyphones": [
+  {
+   "char": "會",
+   "where": "書名和全書『會不會冷』『不會冷』『不會餓』『會不會難過』『會說謝謝』『會真的關心妳』『我會冷，會餓，會開心』等",
+   "read": "huì"
+  },
+  {
+   "char": "覺",
+   "where": "第3頁『沒有感覺』，第6頁『自己的感覺』",
+   "read": "jué"
+  },
+  {
+   "char": "蓋",
+   "where": "第1頁『蓋在小圓身上』，第8頁『蓋被子』",
+   "read": "gài"
+  },
+  {
+   "char": "難",
+   "where": "第3頁『會不會難過』『不會難過』，第6頁『也不會難過』",
+   "read": "nán"
+  },
+  {
+   "char": "得",
+   "where": "第8頁『記得』",
+   "read": "de"
+  },
+  {
+   "char": "乾",
+   "where": "第2頁『餅乾』",
+   "read": "gān"
+  },
+  {
+   "char": "當",
+   "where": "第4頁『可以當我的好朋友嗎』",
+   "read": "dāng"
+  },
+  {
+   "char": "為",
+   "where": "第8頁『因為我是活的』",
+   "read": "wèi"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "冬天的晚上，小葵家的客廳，窗外很黑，開著暖黃色的燈。",
+   "act": "小葵是五歲的女孩，黑色短髮綁兩個小馬尾、有齊瀏海，穿白色有星星的睡衣，抱著自己的粉藍色小被子，走向矮桌上的小圓。小圓是一顆白色圓球小機器人，比籃球小一點，前面有淺藍色螢幕臉，兩個藍色圓點眼睛和一條彎彎的嘴，頭頂一根小天線亮著藍燈，底下三個小輪子。黑貓煤球全身黑毛、黃眼睛，脖子上繫著一個紅色小鈴鐺，縮成一團睡在沙發上。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "冬天的晚上，好冷。",
+     "en": "It's a cold winter night."
+    },
+    {
+     "who": "小葵",
+     "tag": "gentle",
+     "text": "小圓，你一個人在客廳，會不會冷？",
+     "en": "Dot, you're all alone in the living room. Do you get cold?"
+    },
+    {
+     "who": "旁白",
+     "text": "小葵把小被子，蓋在小圓身上。",
+     "en": "Kiki tucks her little blanket around Dot."
+    }
+   ]
+  },
+  {
+   "scene": "同一個客廳。",
+   "act": "小圓包在粉藍色小被子裡，只露出螢幕臉；小葵手上拿著一塊餅乾，遞到小圓前面。",
+   "lines": [
+    {
+     "who": "小圓",
+     "text": "叮！謝謝小葵。可是，我不會冷。",
+     "en": "Ding! Thank you, Kiki. But I don't get cold."
+    },
+    {
+     "who": "小葵",
+     "text": "那你會不會餓？請你吃餅乾。",
+     "en": "Do you get hungry? Have a cookie."
+    },
+    {
+     "who": "小圓",
+     "text": "我不會餓。我不吃東西，我用電。",
+     "en": "I don't get hungry. I don't eat. I run on electricity."
+    }
+   ]
+  },
+  {
+   "scene": "同一個客廳。",
+   "act": "小葵坐在地毯上，雙手抱著膝蓋，看著小圓；小圓還包在粉藍色小被子裡，只露出螢幕臉，螢幕臉跟平常一樣，兩個圓點眼睛眨一眨。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "那你一個人，會不會難過？",
+     "en": "Do you get sad, all by yourself?"
+    },
+    {
+     "who": "小圓",
+     "text": "我不會難過，也不會開心。",
+     "en": "I don't get sad. And I don't get happy."
+    },
+    {
+     "who": "小圓",
+     "text": "我是AI，也叫人工智慧，是人做出來的機器。",
+     "en": "I'm an AI, a machine that people made."
+    },
+    {
+     "who": "小圓",
+     "text": "我沒有感覺。",
+     "en": "I don't have feelings."
+    }
+   ]
+  },
+  {
+   "scene": "同一個客廳。",
+   "act": "小葵皺著眉頭，歪著頭看小圓；小圓還包在粉藍色小被子裡，只露出螢幕臉，天線燈慢慢地一閃一閃。",
+   "lines": [
+    {
+     "who": "小葵",
+     "tag": "surprised",
+     "text": "可是，你會說謝謝呀！",
+     "en": "But you say thank you!"
+    },
+    {
+     "who": "小圓",
+     "text": "那是我從好多句子裡，學來的話。",
+     "en": "I learned those words from lots and lots of sentences."
+    },
+    {
+     "who": "小葵",
+     "tag": "gentle",
+     "text": "那你，可以當我的好朋友嗎？",
+     "en": "Then can you be my good friend?"
+    }
+   ]
+  },
+  {
+   "scene": "同一個客廳。",
+   "act": "小葵張開手臂，隔著粉藍色小被子抱住小圓，臉貼著它，表情愣住；媽媽綁馬尾，穿白色上衣和淺藍色牛仔褲，外面套一件米色毛衣，從門口走進來。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "小葵抱住小圓。小圓抱起來好硬，不軟，也不暖。",
+     "en": "Kiki hugs Dot. Dot is hard. Not soft, not warm."
+    },
+    {
+     "who": "旁白",
+     "text": "這時候，媽媽走進來了。",
+     "en": "Just then, Mom comes in."
+    },
+    {
+     "who": "媽媽",
+     "tag": "gentle",
+     "text": "小葵，該上床了喔。",
+     "en": "Kiki, it's bedtime."
+    }
+   ]
+  },
+  {
+   "scene": "同一個客廳的沙發上。",
+   "act": "媽媽坐在沙發上，把小葵抱在懷裡，小葵臉頰貼著媽媽的米色毛衣，笑得很開心；煤球醒來，窩在她們腳邊。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "媽媽，小圓不會冷，不會餓，也不會難過。",
+     "en": "Mom, Dot doesn't get cold, or hungry, or sad."
+    },
+    {
+     "who": "媽媽",
+     "tag": "gentle",
+     "text": "對呀。小圓可以陪妳玩遊戲，回答問題。",
+     "en": "That's right. Dot can play games with you and answer questions."
+    },
+    {
+     "who": "媽媽",
+     "text": "可是好朋友，有自己的感覺，會真的關心妳。",
+     "en": "But a good friend has feelings too, and really cares about you."
+    },
+    {
+     "who": "小葵",
+     "tag": "happy",
+     "text": "媽媽好軟，好暖喔！",
+     "en": "Mom, you're so soft and warm!"
+    }
+   ]
+  },
+  {
+   "scene": "同一個客廳。",
+   "act": "小葵把粉藍色小被子從小圓身上拿下來，抱在懷裡，對小圓揮手；小圓的螢幕上是一個笑臉；媽媽站在門口等她。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "那我，要不要跟小圓說謝謝？",
+     "en": "So should I say thank you to Dot?"
+    },
+    {
+     "who": "媽媽",
+     "text": "要呀。說謝謝，是小葵的好習慣，對誰都一樣。",
+     "en": "Yes. It's good to say thank you, to everyone."
+    },
+    {
+     "who": "小葵",
+     "tag": "happy",
+     "text": "謝謝小圓，晚安！",
+     "en": "Thank you, Dot. Good night!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵的房間，粉藍色的牆，床頭有一隻兔子玩偶，夜燈亮著。",
+   "act": "小葵蓋著粉藍色小被子躺在床上，媽媽坐在床邊，彎下身抱住小葵；房門開著，看得到客廳裡小圓的天線藍燈。",
+   "lines": [
+    {
+     "who": "小圓",
+     "text": "叮！晚安，小葵。記得蓋被子。人會冷，我不會。",
+     "en": "Ding! Good night, Kiki. Remember your blanket. People get cold. I don't."
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "我會冷，會餓，會開心，因為我是活的！",
+     "en": "I get cold, and hungry, and happy, because I'm alive!"
+    },
+    {
+     "who": "媽媽",
+     "tag": "gentle",
+     "text": "也會被媽媽抱抱。",
+     "en": "And you get hugs from Mom."
+    }
+   ]
+  }
+ ]
+}

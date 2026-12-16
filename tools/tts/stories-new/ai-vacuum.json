@@ -1,0 +1,234 @@
+{
+ "id": "ai-vacuum",
+ "title": "掃地機器人和煤球",
+ "title_en": "The Robot Vacuum and Pepper",
+ "size": "短",
+ "roles": {
+  "小葵": "五歲的小女孩，聲音清亮、好奇，愛問問題，發現破綻時會咯咯笑，認真起來很有主見。",
+  "小圓": "爸爸帶回家的 AI 小機器人，說話前先「叮」一聲，口氣輕快、有一點呆萌，說錯時會老實道歉。",
+  "媽媽": "溫柔的媽媽，說話輕聲、帶著笑，會蹲下來跟小葵好好說。"
+ },
+ "cast": {
+  "小葵": {
+   "find": "童_女",
+   "en": "Tilly"
+  },
+  "小圓": {
+   "find": "夏侯儀_Yu",
+   "en": "Valf - Young, Playful"
+  },
+  "媽媽": {
+   "find": "Nydia",
+   "en": "Linda – Gentle Mom"
+  }
+ },
+ "polyphones": [
+  {
+   "char": "會",
+   "where": "第1頁『它會自己』，第5頁『會發光』",
+   "read": "huì"
+  },
+  {
+   "char": "掃",
+   "where": "書名和全書『掃地機器人』『掃乾淨』",
+   "read": "sǎo"
+  },
+  {
+   "char": "得",
+   "where": "第5頁『免得』",
+   "read": "de"
+  },
+  {
+   "char": "分",
+   "where": "第6頁『分不出』",
+   "read": "fēn"
+  },
+  {
+   "char": "轉",
+   "where": "第2頁『轉了一個彎』，第3頁『就轉彎』，第4頁『又轉彎』『轉彎了』",
+   "read": "zhuǎn"
+  },
+  {
+   "char": "應",
+   "where": "第3頁『感應器』，第5頁『感應器』",
+   "read": "yìng"
+  },
+  {
+   "char": "乾",
+   "where": "第1頁『掃乾淨』，第7頁『清乾淨』",
+   "read": "gān"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "媽媽綁馬尾，穿白色上衣和淺藍色牛仔褲，把一台圓形扁扁的灰色掃地機器人放在地上，上面亮著一顆綠燈。小葵是五歲的女孩，黑色短髮綁兩個小馬尾、有齊瀏海，穿粉藍色洋裝和白襪子，蹲著看。黑貓煤球全身黑毛、黃眼睛，脖子上繫著一個紅色小鈴鐺，躲在沙發下面，只露出黃眼睛。小圓是一顆白色圓球小機器人，比籃球小一點，前面有淺藍色螢幕臉，兩個藍色圓點眼睛和一條彎彎的嘴，頭頂一根小天線亮著藍燈，底下三個小輪子，在矮桌上。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "媽媽買了一台掃地機器人。",
+     "en": "Mom brings home a robot vacuum."
+    },
+    {
+     "who": "媽媽",
+     "tag": "happy",
+     "text": "它會自己在家裡走，把地板掃乾淨。",
+     "en": "It moves around the house by itself and cleans the floor."
+    },
+    {
+     "who": "旁白",
+     "text": "呼呼！掃地機器人開始工作了。",
+     "en": "Whirr! The robot vacuum starts to work."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "掃地機器人撞到沙發腳，往旁邊轉了個彎；小葵趴在地上看它，一臉好奇。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "咚！它碰到沙發，轉了一個彎。",
+     "en": "Bump! It hits the sofa and turns."
+    },
+    {
+     "who": "小葵",
+     "tag": "surprised",
+     "text": "小圓，它是不是看不見呀？",
+     "en": "Dot, can't it see?"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小圓的螢幕上畫著掃地機器人的樣子，前面一圈亮起黃色，表示碰到東西就知道的地方；小葵湊過來看。",
+   "lines": [
+    {
+     "who": "小圓",
+     "text": "叮！它沒有像妳一樣的眼睛。",
+     "en": "Ding! It doesn't have eyes like yours."
+    },
+    {
+     "who": "小圓",
+     "text": "它前面有感應器。碰到東西，它就轉彎。",
+     "en": "It has a bumper sensor in front. When it bumps into something, it turns."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "煤球從沙發下出來，在地毯中間睡著了；掃地機器人慢慢開過去，輕輕碰到煤球的屁股；煤球嚇得跳起來，掃地機器人又轉彎開走。小葵笑倒。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "黑貓煤球，在地毯上睡著了。掃地機器人開過去了。",
+     "en": "Pepper, the black cat, falls asleep on the rug. The robot vacuum rolls closer."
+    },
+    {
+     "who": "旁白",
+     "text": "咚！它碰了一下煤球，又轉彎走了。",
+     "en": "Bump! It touches Pepper, then turns away."
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "它碰到煤球，就跟碰到沙發一樣，轉彎了！",
+     "en": "It turns away from Pepper, just like from the sofa!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的門口，有一個比客廳低一點的台階，地上放著鞋子。",
+   "act": "掃地機器人開到台階邊邊，停住，往後退一點，再轉向；小葵把小圓抱到門口的地板上，兩個一起在後面看。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "掃地機器人開到門口的台階，突然停下來。",
+     "en": "The robot vacuum rolls to the step by the front door and stops."
+    },
+    {
+     "who": "小葵",
+     "text": "它怎麼停了？",
+     "en": "Why did it stop?"
+    },
+    {
+     "who": "小圓",
+     "text": "叮！它下面，有會發光的感應器。",
+     "en": "Ding! Underneath, it has sensors that shine light."
+    },
+    {
+     "who": "小圓",
+     "text": "光照下去，找不到地板，它就停下來，免得掉下去。",
+     "en": "When its light can't find the floor, it stops so it won't fall."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "掃地機器人開過地毯邊，把一塊粉紅色小積木吸進去；小葵指著它大叫；媽媽先關掉掃地機器人，再打開灰塵盒，拿出那塊小積木。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "呼呼！小葵的粉紅色小積木，被吸進去了！",
+     "en": "Whoosh! Kiki's little pink block gets sucked up!"
+    },
+    {
+     "who": "小葵",
+     "tag": "surprised",
+     "text": "那是我的積木！",
+     "en": "That's my block!"
+    },
+    {
+     "who": "小圓",
+     "text": "叮！它分不出積木和灰塵。",
+     "en": "Ding! It can't tell a block from dust."
+    },
+    {
+     "who": "媽媽",
+     "tag": "gentle",
+     "text": "找到了，在灰塵盒裡！掃地以前，要先把小玩具收好。",
+     "en": "Found it, in the dust box! Before it cleans, we need to put the little toys away."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "小葵把地上的積木一塊塊放回盒子，地毯變得好乾淨；掃地機器人在旁邊等。",
+   "lines": [
+    {
+     "who": "小葵",
+     "tag": "proud",
+     "text": "我來幫掃地機器人，把路清乾淨！",
+     "en": "I'll clear the way for the robot vacuum!"
+    },
+    {
+     "who": "旁白",
+     "text": "小葵把積木，一塊又一塊，收進盒子裡。",
+     "en": "Kiki puts her blocks back in the box, one by one."
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，白天，淺藍色的牆、木頭地板上鋪一塊粉藍色圓地毯，窗邊一張矮木桌，地上有一盒彩色積木。",
+   "act": "掃地機器人在客廳繞圈，煤球翹著尾巴，一步一步跟在它後面走；小葵拍手大笑；小圓的螢幕上是一個問號。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "煤球跟在掃地機器人後面，一起在客廳繞圈。",
+     "en": "Pepper follows the robot vacuum around and around the living room."
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "煤球變成掃地機器人的小跟班了！",
+     "en": "Pepper is the robot vacuum's little sidekick!"
+    },
+    {
+     "who": "小圓",
+     "text": "叮！它不知道，後面跟著一隻貓。",
+     "en": "Ding! It has no idea a cat is following it."
+    }
+   ]
+  }
+ ]
+}

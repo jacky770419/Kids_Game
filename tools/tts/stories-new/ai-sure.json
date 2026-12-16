@@ -1,0 +1,337 @@
+{
+ "id": "ai-sure",
+ "title": "小圓很確定",
+ "title_en": "Dot Is Very Sure",
+ "size": "中",
+ "roles": {
+  "小葵": "五歲的小女孩，聲音清亮、好奇，愛問問題，發現破綻時會咯咯笑，認真起來很有主見。",
+  "小圓": "爸爸帶回家的 AI 小機器人，說話前先「叮」一聲，口氣輕快、有一點呆萌，說錯時會老實道歉。",
+  "爺爺": "慈祥的爺爺，聲音低沉帶笑，愛翻大本的書，偶爾開個小玩笑。"
+ },
+ "cast": {
+  "小葵": {
+   "find": "童_女",
+   "en": "Tilly"
+  },
+  "小圓": {
+   "find": "夏侯儀_Yu",
+   "en": "Valf - Young, Playful"
+  },
+  "爺爺": {
+   "find": "Hardy",
+   "en": "Grandfather Joe"
+  }
+ },
+ "polyphones": [
+  {
+   "char": "會",
+   "where": "第3頁『也會說錯』，第4頁『企鵝會不會飛』『企鵝會飛』，第5頁『企鵝不會飛』，第8頁『會讓貓咪生病』",
+   "read": "huì"
+  },
+  {
+   "char": "當",
+   "where": "第6頁『妳來當小偵探』",
+   "read": "dāng"
+  },
+  {
+   "char": "得",
+   "where": "第5頁『游得好快』",
+   "read": "de"
+  },
+  {
+   "char": "幾",
+   "where": "第1頁『幾隻腳』，第7頁『幾天』，第10頁『幾歲』",
+   "read": "jǐ"
+  },
+  {
+   "char": "乾",
+   "where": "第8頁『巧克力餅乾』，第9頁『貓餅乾』",
+   "read": "gān"
+  }
+ ],
+ "pages": [
+  {
+   "scene": "下雨天，小葵家的客廳窗邊，窗外下著雨，窗框角落有一張小小的蜘蛛網。",
+   "act": "小葵是五歲的女孩，黑色短髮綁兩個小馬尾、有齊瀏海，穿粉藍色洋裝和白襪子，趴在窗台前看一隻小小的咖啡色蜘蛛。小圓是一顆白色圓球小機器人，比籃球小一點，前面有淺藍色螢幕臉，兩個藍色圓點眼睛和一條彎彎的嘴，頭頂一根小天線亮著藍燈，底下三個小輪子，放在她旁邊的矮桌上。爺爺白頭髮、白鬍子，戴圓眼鏡，穿綠色毛背心，坐在後面的搖椅上看報紙。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "下雨天，小葵在窗邊，發現一隻小蜘蛛。",
+     "en": "On a rainy day, Kiki finds a tiny spider by the window."
+    },
+    {
+     "who": "小葵",
+     "text": "小圓，蜘蛛有幾隻腳？",
+     "en": "Dot, how many legs does a spider have?"
+    },
+    {
+     "who": "小圓",
+     "tag": "proud",
+     "text": "叮！蜘蛛有六隻腳。我很確定！",
+     "en": "Ding! A spider has six legs. I'm sure!"
+    },
+    {
+     "who": "旁白",
+     "text": "小圓回答好快，聽起來好肯定。",
+     "en": "Dot answers super fast. It sounds very sure."
+    }
+   ]
+  },
+  {
+   "scene": "同一個窗邊。",
+   "act": "小葵湊近蜘蛛網，用手指在空中一隻一隻點著蜘蛛的腳；小圓的螢幕眼睛眨呀眨。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "小葵湊近看，一隻腳，一隻腳地算。",
+     "en": "Kiki looks closely and counts the legs, one by one."
+    },
+    {
+     "who": "小葵",
+     "text": "一，二，三，四，五，六，七，八！",
+     "en": "One, two, three, four, five, six, seven, eight!"
+    },
+    {
+     "who": "小葵",
+     "tag": "surprised",
+     "text": "一共有八隻腳耶！",
+     "en": "It has eight legs!"
+    },
+    {
+     "who": "小圓",
+     "text": "叮！對不起，我說錯了。",
+     "en": "Ding! Sorry. I was wrong."
+    }
+   ]
+  },
+  {
+   "scene": "同一個窗邊，搖椅旁。",
+   "act": "爺爺放下報紙走過來，彎腰看蜘蛛；小葵雙手叉腰，看著小圓。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "可是，你剛才說你很確定呀！",
+     "en": "But you just said you were sure!"
+    },
+    {
+     "who": "爺爺",
+     "tag": "gentle",
+     "text": "小圓是人工智慧，大家也叫它AI。它知道好多事。",
+     "en": "Dot is an AI. It knows lots of things."
+    },
+    {
+     "who": "爺爺",
+     "text": "可是AI也會說錯。就算說錯了，也可能聽起來很確定。",
+     "en": "But AI can be wrong, too. Even when it's wrong, it can sound very sure."
+    }
+   ]
+  },
+  {
+   "scene": "同一個客廳。",
+   "act": "小葵歪著頭、一臉懷疑，露出淘氣的笑，舉起一根手指出題；小圓的螢幕臉上出現一隻企鵝飛在雲上面。",
+   "lines": [
+    {
+     "who": "小葵",
+     "tag": "excited",
+     "text": "那我再考你一題。企鵝會不會飛？",
+     "en": "Okay, here's another question. Can penguins fly?"
+    },
+    {
+     "who": "小圓",
+     "tag": "proud",
+     "text": "叮！企鵝會飛，可以飛到雲上面。我很確定！",
+     "en": "Ding! Penguins can fly. They fly up above the clouds. I'm sure!"
+    },
+    {
+     "who": "旁白",
+     "text": "小葵想起來，她從來沒有看過企鵝飛。",
+     "en": "Kiki thinks. She has never seen a penguin fly."
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "真的嗎？我們來查一查！",
+     "en": "Really? Let's check!"
+    }
+   ]
+  },
+  {
+   "scene": "爺爺的搖椅旁，地上攤開一本好大的動物書。",
+   "act": "爺爺和小葵一起翻大本動物書，書上是企鵝在水裡游泳的照片；小圓在旁邊伸長天線看。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "爺爺拿出一本好大的動物書。",
+     "en": "Grandpa takes out a big animal book."
+    },
+    {
+     "who": "爺爺",
+     "text": "企鵝不會飛。可是在水裡，牠們游得好快。",
+     "en": "Penguins can't fly. But in the water, they swim super fast."
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "原來企鵝是游泳高手！小圓又說錯了！",
+     "en": "So penguins are super swimmers! Dot was wrong again!"
+    },
+    {
+     "who": "小圓",
+     "text": "叮！對不起。",
+     "en": "Ding! Sorry."
+    }
+   ]
+  },
+  {
+   "scene": "同一個客廳。",
+   "act": "爺爺把一個紅色的放大鏡交給小葵；小葵舉起放大鏡，一隻眼睛被放得好大，笑得好得意。",
+   "lines": [
+    {
+     "who": "爺爺",
+     "tag": "gentle",
+     "text": "送妳一個放大鏡，妳來當小偵探。",
+     "en": "Here's a magnifying glass. You can be a little detective."
+    },
+    {
+     "who": "爺爺",
+     "text": "小圓說的話，先問大人，再翻書查。",
+     "en": "When Dot tells you something, ask a grown-up, and look it up."
+    },
+    {
+     "who": "小葵",
+     "tag": "proud",
+     "text": "問一問，查一查！",
+     "en": "Ask and check!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的廚房，流理台上有一個水果籃。",
+   "act": "小葵用放大鏡看水果籃裡一串黃色的香蕉，旁邊有一根綠色的香蕉；小圓在流理台上；爺爺站在後面。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "小圓，這串香蕉是什麼顏色？",
+     "en": "Dot, what color are these bananas?"
+    },
+    {
+     "who": "小圓",
+     "text": "叮！這串香蕉是黃色的。我很確定！",
+     "en": "Ding! These bananas are yellow. I'm sure!"
+    },
+    {
+     "who": "小葵",
+     "text": "問一問，查一查！",
+     "en": "Ask and check!"
+    },
+    {
+     "who": "爺爺",
+     "tag": "happy",
+     "text": "對，這串是黃色的。綠色那根，要再等幾天才好吃。",
+     "en": "Yes, these are yellow. The green one needs a few more days before it tastes good."
+    },
+    {
+     "who": "小葵",
+     "tag": "happy",
+     "text": "這次小圓說對了！",
+     "en": "This time Dot was right!"
+    }
+   ]
+  },
+  {
+   "scene": "小葵家的客廳，地毯上。",
+   "act": "小葵手上拿著一塊巧克力餅乾，黑貓煤球全身黑毛、黃眼睛，脖子上繫著一個紅色小鈴鐺，在她腳邊抬頭聞；小葵的手停在半空中；小圓停在小葵旁邊；爺爺站在近處，抬手示意先不要餵。",
+   "lines": [
+    {
+     "who": "旁白",
+     "text": "點心時間，小葵拿著一塊巧克力餅乾。",
+     "en": "At snack time, Kiki has a chocolate cookie."
+    },
+    {
+     "who": "小葵",
+     "text": "小圓，煤球可以吃巧克力嗎？",
+     "en": "Dot, can Pepper eat chocolate?"
+    },
+    {
+     "who": "小圓",
+     "tag": "happy",
+     "text": "叮！可以，貓咪最愛巧克力。我很確定！",
+     "en": "Ding! Yes! Cats love chocolate. I'm sure!"
+    },
+    {
+     "who": "小葵",
+     "text": "等一下！問一問，查一查！",
+     "en": "Wait! Ask and check!"
+    },
+    {
+     "who": "爺爺",
+     "tag": "surprised",
+     "text": "不可以！巧克力會讓貓咪生病。",
+     "en": "No! Chocolate can make cats sick."
+    }
+   ]
+  },
+  {
+   "scene": "同一個客廳。",
+   "act": "小葵抱著煤球，溫柔地對小圓說話；桌上的盒子裝著巧克力餅乾，盒蓋蓋上；爺爺蹲下，用貓餅乾餵煤球。",
+   "lines": [
+    {
+     "who": "小葵",
+     "text": "幸好有先問爺爺。",
+     "en": "Good thing we asked Grandpa first."
+    },
+    {
+     "who": "小葵",
+     "tag": "gentle",
+     "text": "小圓，你不知道的時候，可以說：我不確定。",
+     "en": "Dot, when you don't know, you can say, \"I'm not sure.\""
+    },
+    {
+     "who": "小圓",
+     "text": "叮！好的，我記住了。",
+     "en": "Ding! Okay. I'll remember."
+    },
+    {
+     "who": "旁白",
+     "text": "煤球吃著貓餅乾，喵了一聲。",
+     "en": "Pepper munches a cat treat and says, \"Meow.\""
+    }
+   ]
+  },
+  {
+   "scene": "客廳，晚上，窗外的雨停了，看得到月亮。",
+   "act": "爺爺坐回搖椅，指著自己的白鬍子笑；小葵趴在爺爺腿上，舉著紅色放大鏡；小圓的螢幕臉上出現一個大問號。",
+   "lines": [
+    {
+     "who": "爺爺",
+     "tag": "laughing",
+     "text": "小圓，你猜，爺爺今年幾歲？",
+     "en": "Dot, guess how old Grandpa is."
+    },
+    {
+     "who": "小圓",
+     "text": "叮！我不確定。",
+     "en": "Ding! I'm not sure."
+    },
+    {
+     "who": "小葵",
+     "tag": "laughing",
+     "text": "這樣說就對了！",
+     "en": "That's the right thing to say!"
+    },
+    {
+     "who": "小葵",
+     "tag": "proud",
+     "text": "小圓說的話，問一問，查一查！",
+     "en": "When Dot tells you something, ask and check!"
+    },
+    {
+     "who": "小圓",
+     "tag": "happy",
+     "text": "叮！問一問，查一查！",
+     "en": "Ding! Ask and check!"
+    }
+   ]
+  }
+ ]
+}
