@@ -61,14 +61,35 @@
   });
 
   /* --- 選圖畫面 --- */
-  PICTURES.forEach(pic => {
+  /* 故事書拼圖：新書書單（js/story-books.js）裡帶 puzzle.jpg 的那幾本，一本一張（故事裡的一幕，裁成正方形）。
+     圖跟著那本書由 js/book-sync.js 在背景下載（不放進核心離線包）；還沒下載、又沒網路時圖載不進來，那張就先藏起來。 */
+  const STORY_PICS = (window.STORY_BOOKS || []).map(b => {
+    const f = (b.files || []).find(r => /\/puzzle\.jpg$/.test(r[0]));
+    return f && { name: b.title.zh, src: f[0], word: (b.title.en || '').toLowerCase(), story: true };
+  }).filter(Boolean);
+
+  function addSection(icon, zyText) {
+    const h = document.createElement('div');
+    h.className = 'pic-sec';
+    h.innerHTML = `<i data-ic="${icon}"></i><span data-zy="${zyText}"></span>`;
+    picGrid.appendChild(h);
+    if (window.UI) UI.hydrate(h);
+  }
+  function addThumb(pic) {
     const btn = document.createElement('button');
     btn.className = 'pic-thumb' + (doneSet.has(pic.src) ? ' starred' : '');
     btn.innerHTML = `<img src="${pic.src}" alt="${pic.name}" loading="lazy">`;
+    if (pic.story) btn.querySelector('img').addEventListener('error', () => { btn.hidden = true; });
     thumbs.set(pic.src, btn);
     btn.addEventListener('click', () => { Sound.click(); startGame(pic); });
     picGrid.appendChild(btn);
-  });
+  }
+  if (STORY_PICS.length) {
+    addSection('book', '故ㄍㄨˋ 事ㄕˋ 書ㄕㄨ');
+    STORY_PICS.forEach(addThumb);
+    addSection('image', '圖ㄊㄨˊ 畫ㄏㄨㄚˋ');
+  }
+  PICTURES.forEach(addThumb);
 
   backBtn.addEventListener('click', () => { Sound.click(); winOverlay.hidden = true; showSelect(); });
   document.getElementById('againBtn').addEventListener('click', () => {

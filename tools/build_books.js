@@ -49,6 +49,8 @@ for (const id of shelf) {
   actors.forEach((a) => Object.values(Data.SPRITES[a]).forEach((d) => d.src && files.add(d.src)));
   st.pages.forEach((p) => files.add(p.bg));
   files.add(st.cover.bg);
+  // 拼圖頁用的一幕（_tts/puzzle_work 截圖裁成正方形；js/puzzle.js 讀書單裡的 puzzle.jpg）
+  if (fs.existsSync(path.join(root, `assets/books/${id}/puzzle.jpg`))) files.add(`assets/books/${id}/puzzle.jpg`);
   const hero = Data.SPRITES[st.cover.actor][st.cover.pose].src;
 
   // 磁碟上有、但分鏡沒用到的圖：提醒一下（別把用不到的檔放進版本庫）

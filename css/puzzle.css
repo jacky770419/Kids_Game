@@ -25,6 +25,18 @@ body.puzzle {
   padding: 14px 12px calc(24px + var(--sb)) 4px;
 }
 
+/* 選圖牆的小標題（故事書／圖畫）：佔滿一整列，平的 */
+.pic-sec {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 6px 0 -10px 6px;
+  font-size: 30px;
+  line-height: 1;
+}
+.pic-sec .ic { width: 34px; height: 34px; }
+
 .levels {
   flex: none;
   align-self: flex-start;

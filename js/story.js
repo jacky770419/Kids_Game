@@ -898,6 +898,8 @@
   function showShot(spec) {
     const [id, pg, sec, lg] = spec.split(',');
     if (lg === 'en' || lg === 'zh') { lang = lg; applyLang(); }
+    // …,clean：藏起頁點，拿故事畫面做拼圖圖片時用（tools 截圖）
+    if (spec.split(',').includes('clean')) dotsEl.style.visibility = 'hidden';
     openStory(id, true).then(() => {
       if (!story) return;
       instant = true;
