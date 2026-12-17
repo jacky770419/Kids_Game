@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>積木屋 - 小小遊樂園</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/blocks.css">
+</head>
+<body class="blocks">
+
+<!-- 左上：回家（要按住）、上一層、小熊泡泡；照圖搭時多一張「照這樣搭」的小圖（平的，不能按）；
+     最右邊（板面右上角的正上方）一顆要按住的小垃圾桶。 -->
+<header class="top">
+  <div class="nav">
+    <a href="index.html" class="btn xl home-hold" aria-label="回首頁（按住）"><i data-ic="home"></i></a>
+    <button id="backBtn" type="button" class="btn xl" aria-label="換一個" hidden><i data-ic="back"></i></button>
+  </div>
+  <div id="guide" class="guide" data-guide="要ㄧㄠˋ 搭ㄉㄚ 什ㄕㄣˊ 麼˙ㄇㄜ"></div>
+  <div id="targetCard" class="target" aria-label="照這樣搭" hidden><canvas id="targetCanvas"></canvas></div>
+  <span class="spacer"></span>
+  <button id="clearBtn" type="button" class="btn sm" aria-label="全部清掉（按住）" hidden><i data-ic="trash"></i></button>
+</header>
+
+<!-- 選擇畫面：上面自己搭（三個地方，卡片上是上次搭到一半的樣子），下面照圖搭（卡片就是要搭的東西，大的在後面） -->
+<main id="selectScreen">
+  <h2 class="sec" data-zy="自ㄗˋ 己ㄐㄧˇ 搭ㄉㄚ"></h2>
+  <div id="freeGrid" class="pic-grid"></div>
+  <h2 class="sec" data-zy="照ㄓㄠˋ 圖ㄊㄨˊ 搭ㄉㄚ"></h2>
+  <div id="levelGrid" class="pic-grid lv-grid"></div>
+</main>
+
+<main id="gameScreen" hidden>
+  <!-- 板面固定 4:3（寬 12 格），整塊是一張 canvas。板面本身是平的，上面的積木才是可以拿的。 -->
+  <div id="boardWrap">
+    <div id="board" role="img">
+      <canvas id="boardCanvas"></canvas>
+    </div>
+  </div>
+  <!-- 右邊的盒子：顏色、積木、最下面上一步＋綠色完成（照圖搭沒有完成鈕：搭對了自己會過關） -->
+  <aside id="tray" class="box">
+    <div id="colorRow" class="colors"></div>
+    <div id="trayScroll"></div>
+    <div class="box-foot">
+      <button id="undoBtn" type="button" class="btn" aria-label="收回上一塊"><i data-ic="undo"></i></button>
+      <button id="doneBtn" type="button" class="btn go" aria-label="搭好了"><i data-ic="check"></i></button>
+    </div>
+  </aside>
+</main>
+
+<!-- 跟著手指走的那一塊積木 -->
+<canvas id="floater" hidden></canvas>
+
+<canvas id="confettiCanvas"></canvas>
+
+<div id="doneOverlay" class="done" hidden>
+  <div class="done-art">
+    <span class="done-pic"><img id="donePic" alt="搭好的積木"></span>
+    <img class="done-bear" src="assets/stickers/bear.png" alt="">
+  </div>
+  <div class="done-side">
+    <div class="done-title" data-zy="好ㄏㄠˇ 棒ㄅㄤˋ"></div>
+    <div class="done-row">
+      <button id="againBtn" type="button" class="btn" aria-label="繼續搭"></button>
+      <button id="nextBtn" type="button" class="btn go" aria-label="換一個"></button>
+    </div>
+  </div>
+</div>
+
+<script src="js/kiosk.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/speech.js"></script>
+<script src="js/music.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/blocks-state.js"></script>
+<script src="js/blocks-data.js"></script>
+<script src="js/blocks-draw.js"></script>
+<script src="js/blocks.js"></script>
+<script src="js/book-sync.js"></script>
+<script>
+/* 註冊 service worker：離線可玩全靠它。失敗就靜默略過，網頁照常運作，只是沒有離線能力。 */
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+</body>
+</html>

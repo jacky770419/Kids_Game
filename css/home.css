@@ -266,3 +266,22 @@ body.home {
   .door .l1 { left: 5%; top: 6%; width: auto; height: 88%; }
   .door .l2 { left: auto; right: 5%; bottom: 6%; width: auto; height: 88%; }
 }
+
+/* --- 第八扇門：積木屋 ---
+   跟動動腦分最右邊那一欄：橫放時動動腦在上、積木屋在下；直放時最下面那一排左右各一扇。
+   動動腦的窗變成原本的一半高，裡面的大野狼和小羊改成左右並排站在下面。 */
+.d-logic { grid-row: 1; }
+.d-blocks { --c: #C77DE8; --d: #9F55C4; --t: #F5E6FF; grid-column: 4; grid-row: 2; }
+.d-blocks .name { font-size: 34px; padding: 6px 12px 6px 14px; }
+.door .l1 { left: 4%; top: auto; bottom: 4%; width: auto; height: 64%; }
+.door .l2 { left: auto; right: 4%; bottom: 4%; width: auto; height: 56%; }
+.door .bk { position: absolute; left: 6%; right: 6%; bottom: 0; width: 88%; height: 92%; }
+@media (orientation: portrait) {
+  .d-logic { grid-column: 1; grid-row: 4; }
+  .d-blocks { grid-column: 2; grid-row: 4; flex-direction: row; gap: 18px; }
+  .d-blocks .win { height: 100%; }
+  .door .lbeads { top: 6%; left: 0; right: 0; transform: none; }
+  .door .lbeads b { width: 15%; }
+  .door .l1 { left: 4%; top: auto; bottom: 4%; width: auto; height: 66%; }
+  .door .l2 { left: auto; right: 4%; bottom: 4%; width: auto; height: 58%; }
+}

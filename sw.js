@@ -6,12 +6,12 @@
    音樂也在清單裡——離線沒有背景音樂，對她來說就是壞掉了。
 
    放在 repo 根目錄是必要的：service worker 的 scope 不能超過自己的所在目錄，
-   放在根目錄才能同時涵蓋 index / coloring / puzzle / words / stickers / cake / story 七頁。
+   放在根目錄才能同時涵蓋 index / coloring / puzzle / words / stickers / cake / story / logic / blocks 九頁。
 
    汰舊方式：改動任何被快取的檔案時，把 CACHE_VERSION 往上加一號。
    activate 會刪掉所有 kids- 開頭但版本不符的 cache，不會留下舊檔混用。 */
 
-const CACHE_VERSION = 'v38';
+const CACHE_VERSION = 'v39';
 const CACHE_NAME = 'kids-' + CACHE_VERSION;
 /* 新書（js/story-books.js 書單上的）不在預先快取裡：js/book-sync.js 在背景一本一本抓進這個 cache，
    它不跟版號走（改版不刪、不重抓），每個檔用書單上的雜湊判斷要不要更新。
@@ -31,6 +31,7 @@ const PRECACHE = [
   'cake.html',
   'story.html',
   'logic.html',
+  'blocks.html',
   'manifest.json',
   // 樣式：base 是共用的（按鈕、注音、小熊泡泡、完成畫面），其餘一頁一支
   'css/base.css',
@@ -47,6 +48,8 @@ const PRECACHE = [
   'css/logic-beads.css',
   'css/logic-detective.css',
   'css/logic-river.css',
+  // 積木屋：背景和積木都是程式現場畫的，沒有圖檔
+  'css/blocks.css',
   // 程式
   'js/ui.js',
   'js/home.js',
@@ -92,6 +95,10 @@ const PRECACHE = [
   'js/logic-beads.js',
   'js/logic-detective.js',
   'js/logic-river.js',
+  'js/blocks-state.js',
+  'js/blocks-data.js',
+  'js/blocks-draw.js',
+  'js/blocks.js',
   'assets/logic/goat.png',
   'assets/logic/mama.png',
   'assets/logic/bg-dining.jpg',

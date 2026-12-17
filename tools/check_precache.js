@@ -19,7 +19,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
-const HTML_PAGES = ['index.html', 'coloring.html', 'puzzle.html', 'words.html', 'stickers.html', 'cake.html', 'story.html', 'logic.html'];
+const HTML_PAGES = ['index.html', 'coloring.html', 'puzzle.html', 'words.html', 'stickers.html', 'cake.html', 'story.html', 'logic.html', 'blocks.html'];
 
 const problems = [];   // 逐筆缺漏，最後一次印出
 function fail(msg) { problems.push(msg); }

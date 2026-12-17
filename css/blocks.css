@@ -1,0 +1,181 @@
+/* 積木屋（房間色：丁香紫）。共用的按鈕、盒子、注音、完成畫面都在 css/base.css，這裡只放這一頁自己的版面。
+   版面跟貼紙頁同一個骨架：左邊上面一列按鈕＋板面，右邊整個高度的盒子。 */
+body.blocks { --room: #C77DE8; --lip: #9F55C4; --tint: #F5E6FF; }
+body.blocks {
+  display: flex;
+  flex-direction: column;
+}
+
+.blocks .top { position: relative; }
+.blocks .nav { display: flex; gap: 16px; position: relative; z-index: 120; }
+
+/* ===== 選擇畫面 ===== */
+#selectScreen {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 0 calc(24px + var(--sr)) calc(28px + var(--sb)) calc(24px + var(--sl));
+}
+/* 分區標題：平的字（不能按） */
+.sec {
+  font-weight: 400;
+  font-size: 38px;
+  line-height: 1;
+  display: flex;
+  padding: 10px 6px 18px;
+}
+.sec + .pic-grid { margin-bottom: 18px; }
+.blocks .pic-thumb canvas.scene {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  height: auto;
+  border-radius: 22px;
+}
+/* 照圖搭一排四張（12 關剛好三排） */
+.lv-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+/* ===== 搭積木中 ===== */
+.blocks.playing {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto minmax(0, 1fr);
+}
+.blocks.playing .top { grid-column: 1; grid-row: 1; padding-right: 16px; }
+.blocks.playing #gameScreen { display: contents; }
+
+/* 照這樣搭：一張平的白卡（是說明，不能按） */
+.target {
+  flex: none;
+  width: 168px;
+  height: 104px;
+  padding: 6px;
+  border-radius: 24px;
+  background: #fff;
+  border: 4px dashed var(--room);
+}
+.target canvas { display: block; width: 100%; height: 100%; }
+
+#boardWrap {
+  grid-column: 1;
+  grid-row: 2;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 0 16px calc(16px + var(--sb)) calc(16px + var(--sl));
+  container-type: size;
+}
+#board {
+  position: relative;
+  flex: none;
+  width: 100%;
+  max-height: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 28px;
+  overflow: hidden;
+  background: #fff;
+}
+@supports (width: 1cqw) {
+  #board { width: min(100cqw, 100cqh * 4 / 3); max-height: none; }
+}
+#boardCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+#clearBtn { align-self: flex-end; margin-bottom: 8px; }
+.blocks .btn.sm.hold:active { box-shadow: 0 6px 0 var(--lip); }
+
+/* ===== 右邊的盒子 ===== */
+#tray {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  width: 264px;
+  min-height: 0;
+  margin: calc(16px + var(--st)) calc(16px + var(--sr)) calc(16px + var(--sb)) 0;
+  transition: box-shadow .12s ease;
+}
+#tray.drop { box-shadow: inset 0 0 0 8px var(--room); }
+
+/* 顏色：九顆，三顆一排；每顆是一個積木凸點的樣子 */
+.colors {
+  flex: none;
+  display: grid;
+  grid-template-columns: repeat(3, 64px);
+  justify-content: space-between;
+  gap: 18px 0;
+  padding: 4px 0 8px;
+}
+.swatch .dot {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 4px solid;
+  pointer-events: none;
+}
+.blocks .btn.swatch.sel { background: #fff; }
+
+/* 積木：可以上下捲；一格一種形狀，長的（3、4 格）一格佔一整排 */
+#trayScroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 84px;
+  gap: 18px 14px;
+  align-content: start;
+  padding: 16px 0 12px;
+  border-top: 3px solid var(--line);
+}
+.tray-item {
+  border-radius: 22px;
+  background: #F1E4FA;          /* 比盒子深一點：白色積木放在上面才看得到 */
+  box-shadow: 0 6px 0 #DCC3EC;
+  transition: transform .08s ease, box-shadow .08s ease;
+  touch-action: none;
+}
+.tray-item.wide { grid-column: span 2; }
+.tray-item.pressed { transform: translateY(4px); box-shadow: 0 2px 0 #DCC3EC; }
+.tray-item canvas { display: block; width: 100%; height: 100%; pointer-events: none; }
+
+/* 跟著手指走的那一塊 */
+#floater {
+  position: fixed;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  z-index: 200;
+  filter: drop-shadow(0 10px 0 rgba(51, 39, 79, .18));
+}
+
+/* ===== 完成畫面：主角是她搭好的那張（4:3） ===== */
+.blocks .done-pic { width: min(46vw, 70vh); aspect-ratio: 4 / 3; }
+.blocks .done-bear { right: -96px; bottom: -96px; height: min(220px, 30vh); }
+@media (orientation: landscape) {
+  .blocks .done { padding-left: calc(40px + var(--sl)); }
+}
+
+/* ===== 直向：盒子還是在右邊（窄一點），小熊泡泡收起來 ===== */
+@media (orientation: portrait) {
+  /* 自己搭三張、照圖搭一排三張：直放也排得整整齊齊，不會有一張落單 */
+  .blocks .pic-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 18px; }
+  #tray { width: 232px; }
+  .colors { grid-template-columns: repeat(3, 56px); }
+  .colors .btn.sm { width: 56px; height: 56px; }
+  .swatch .dot { width: 32px; height: 32px; }
+  .blocks.playing .guide { display: none; }
+  .target { width: 150px; height: 96px; }
+  .blocks .done-pic { width: min(72vw, 52vh); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tray-item, #tray { transition: none; }
+}

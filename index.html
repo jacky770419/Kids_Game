@@ -30,7 +30,7 @@
   <button id="parentBtn" type="button" class="adult" aria-label="大人專區（按住兩秒）"><i data-ic="lock"></i>大人</button>
 </header>
 
-<!-- 六個門：位置跟舊版一樣（拼圖、著色、單字／貼紙、甜點店、故事書），她不用重新認。
+<!-- 門（原本六個）：位置跟舊版一樣（拼圖、著色、單字／貼紙、甜點店、故事書），她不用重新認。
      門上直接放那個遊戲裡的東西，不用讀字也知道是什麼。 -->
 <main class="doors">
   <a class="door d-puzzle" href="puzzle.html" aria-label="拼圖">
@@ -83,6 +83,24 @@
       <img class="st l2" src="assets/logic/goat.png" alt="">
     </span>
     <span class="name" data-zy="動ㄉㄨㄥˋ 動ㄉㄨㄥˋ 腦ㄋㄠˇ"></span>
+  </a>
+  <!-- 第八扇門：積木屋。跟動動腦分最右邊那一欄（上下各一半），前面六扇還是沒動。
+       窗裡的積木是手寫的 SVG（首頁不載積木屋的程式），顏色跟積木屋盒子裡的一樣 -->
+  <a class="door d-blocks" href="blocks.html" aria-label="積木屋">
+    <span class="win">
+      <svg class="bk" viewBox="0 0 120 100" aria-hidden="true">
+        <rect x="0" y="86" width="120" height="14" fill="#A9D98F"/>
+        <g stroke-width="2.4" stroke-linejoin="round">
+          <rect x="24" y="58" width="72" height="28" rx="3" fill="#4AA8EE" stroke="#2F72A2"/>
+          <rect x="33" y="30" width="54" height="28" rx="3" fill="#FF8FC0" stroke="#AD6183"/>
+          <rect x="42" y="12" width="36" height="18" rx="3" fill="#FFD84D" stroke="#AD9334"/>
+          <rect x="47" y="6" width="9" height="6" rx="1.5" fill="#FFD84D" stroke="#AD9334"/>
+          <rect x="64" y="6" width="9" height="6" rx="1.5" fill="#FFD84D" stroke="#AD9334"/>
+        </g>
+        <g fill="#fff" opacity=".45"><rect x="28" y="61" width="64" height="3"/><rect x="37" y="33" width="46" height="3"/><rect x="46" y="15" width="28" height="3"/></g>
+      </svg>
+    </span>
+    <span class="name" data-zy="積ㄐㄧ 木ㄇㄨˋ 屋ㄨ"></span>
   </a>
 </main>
 
