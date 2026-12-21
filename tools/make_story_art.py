@@ -28,8 +28,16 @@ HOLES = {'net_torn': 0, 'lion_net': 280}
 
 
 def fill_holes(white, bg, min_area):
-    """把沒連到四邊、面積 ≥ min_area 的白色連通塊也當成底。"""
+    """把沒連到四邊、面積 ≥ min_area 的白色連通塊也當成底。
+    min_area 也可以寫成 {"min": 面積, "box": [左, 上, 右, 下]}（box 是 0～1 的比例）：
+    只挖整塊都在框裡的白色，用在籠子格子這種比白襪、眼白還小的洞（2026-12-22 燕子送的葫蘆）。"""
     H, W = white.shape
+    box = None
+    if isinstance(min_area, dict):
+        if 'box' in min_area:
+            l, t, r, b = min_area['box']
+            box = (round(l * W), round(t * H), round(r * W), round(b * H))
+        min_area = min_area.get('min', 1)
     seen = bg.copy()
     for y0, x0 in zip(*np.nonzero(white & ~bg)):
         if seen[y0, x0]:
@@ -46,13 +54,23 @@ def fill_holes(white, bg, min_area):
                     comp.append((ny, nx))
         if len(comp) >= min_area:
             ys, xs = zip(*comp)
+            if box and not (box[0] <= min(xs) and max(xs) < box[2] and box[1] <= min(ys) and max(ys) < box[3]):
+                continue
             bg[list(ys), list(xs)] = True
 
 
-def cutout(path, holes=None):
+def _grow(mask, r):
+    """mask 往外長 r 像素。"""
+    return np.array(Image.fromarray(mask.astype(np.uint8) * 255).filter(ImageFilter.MaxFilter(2 * r + 1))) > 0
+
+
+def cutout(path, holes=None, seal=0):
+    """seal＞0：灌水前先把線條加粗 seal 像素，封住外框上的小縫（鬍鬚穿過頭部外框的地方），
+    灌完再把底往白色長回 seal 像素。2026-12-22 三隻小貓的小咪（白貓）身體被從縫灌掉才加的。"""
     rgb = np.array(Image.open(path).convert('RGB')).astype(np.float32)
     H, W = rgb.shape[:2]
-    white = rgb.min(axis=2) >= 232
+    white_all = rgb.min(axis=2) >= 232
+    white = ~_grow(~white_all, seal) if seal else white_all
     bg = np.zeros((H, W), bool)
     q = deque((y, x) for x in range(W) for y in (0, H - 1) if white[y, x])
     q.extend((y, x) for y in range(H) for x in (0, W - 1) if white[y, x])
@@ -64,6 +82,10 @@ def cutout(path, holes=None):
             if 0 <= ny < H and 0 <= nx < W and white[ny, nx] and not bg[ny, nx]:
                 bg[ny, nx] = True
                 q.append((ny, nx))
+    if seal:
+        for _ in range(seal):
+            bg |= _grow(bg, 1) & white_all
+        white = white_all
     if holes is not None:
         fill_holes(white, bg, holes)
     band = (np.array(Image.fromarray(bg.astype(np.uint8) * 255).filter(ImageFilter.MaxFilter(7))) > 0) & ~bg

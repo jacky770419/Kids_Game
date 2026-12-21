@@ -48,6 +48,7 @@ def white_bg(src):
 def do_art(sid, out):
     opt = ART_OPT.get(sid, {})
     holes, maxs, skip = opt.get('holes', {}), opt.get('max', {}), set(opt.get('skip', []))
+    seal = opt.get('seal', {})   # 逐張封縫像素數，見 make_story_art.cutout
     src_dir = os.path.join(ART, sid)
     n = 0
     for f in sorted(os.listdir(src_dir)):
@@ -69,7 +70,7 @@ def do_art(sid, out):
             dst = os.path.join(out, name.replace('_', '-') + '.png')
             if fresh(dst, src):
                 continue
-            sub = cutout(white_bg(src), holes.get(name))
+            sub = cutout(white_bg(src), holes.get(name), seal.get(name, 0))
             s = maxs.get(name, DEFAULT_MAX) / max(sub.size)
             im = sub.resize((round(sub.width * s), round(sub.height * s)), Image.LANCZOS)
             im.quantize(256, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE).save(dst, optimize=True)

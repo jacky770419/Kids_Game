@@ -17,9 +17,33 @@
       "houyi_smile_up": 3000
     }
   },
+  "monkeys-moon": {
+    "holes": {
+      "chain_hang": 3000,
+      "chain_tired": 3000,
+      "brother_pull": 3000,
+      "trio_look": 3000,
+      "trio_laugh": 3000,
+      "little_run": {"min": 500, "box": [0.3, 0.58, 0.42, 0.7]},
+      "little_peek": {"min": 500, "box": [0.28, 0.67, 0.68, 0.79]},
+      "grandpa_beard": {"min": 500, "box": [0.47, 0.68, 0.56, 0.88]},
+      "grandpa_point": {"min": 500, "box": [0.6, 0.51, 0.67, 0.58]}
+    }
+  },
   "zodiac": {
     "skip": [
       "bg_village_rain"
     ]
+  },
+  "heungbu": {
+    "holes": {
+      "nolbu_blush": 2300, "nolbu_lure": {"min": 20, "box": [0.03, 0.58, 0.3, 0.87]}
+    }
+  },
+  "three-kittens": {
+    "seal": {"kits_call": 1, "kits_eat": 1, "pip_run": 1, "wash_duo": 2}
+  },
+  "wolf-goats": {
+    "seal": {"kids_hop": 4, "kids_cheer": 4, "kids_bells": 4, "kids_nod": 4, "kids_shake": 4}
   }
 }
