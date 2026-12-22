@@ -1,5 +1,17 @@
 {
   "_說明": "新書插圖轉檔的個別設定：holes＝被圍住的白縫也挖掉（最小面積，原圖像素）；max＝最長邊（預設 640）；skip＝不轉的原圖",
+  "ai-steps": {
+    "holes": {
+      "duo_tickle": {"min": 2000, "box": [0.52, 0.58, 0.64, 0.64]},
+      "dad_robot_salute": {"min": 2000, "box": [0.31, 0.24, 0.40, 0.37]},
+      "dad_block_head": {"min": 200, "box": [0.48, 0.88, 0.53, 0.97]},
+      "dad_sit": {"min": 200, "box": [0.33, 0.69, 0.41, 0.75]}
+    }
+  },
+  "bremen": {
+    "holes": {"tower_shadow": 2000},
+    "seal": {"donkey_dream": 3, "donkey_walk": 3, "donkey_bray": 4, "donkey_rooster_sing": 2, "tower": 2}
+  },
   "cinderella": {
     "holes": {
       "ella_cry": 280,
