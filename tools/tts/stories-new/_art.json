@@ -35,9 +35,22 @@
       "bg_village_rain"
     ]
   },
+  "heart": {
+    "holes": {
+      "heart_hello": {"min": 1000, "box": [0.24, 0.67, 0.76, 0.73]},
+      "heart_fist": {"min": 1000, "box": [0.72, 0.665, 0.79, 0.72]},
+      "heart_push": {"min": 2000, "box": [0.67, 0.62, 0.84, 0.7]},
+      "hui_rope": {"min": 2000, "box": [0.32, 0.7, 0.525, 0.943]}
+    }
+  },
   "heungbu": {
     "holes": {
       "nolbu_blush": 2300, "nolbu_lure": {"min": 20, "box": [0.03, 0.58, 0.3, 0.87]}
+    }
+  },
+  "mitten": {
+    "holes": {
+      "sled": 2000, "boy_search": {"min": 400, "box": [0.6, 0.68, 0.92, 0.76]}
     }
   },
   "three-kittens": {
@@ -45,5 +58,10 @@
   },
   "wolf-goats": {
     "seal": {"kids_hop": 4, "kids_cheer": 4, "kids_bells": 4, "kids_nod": 4, "kids_shake": 4}
+  },
+  "whose-baby": {
+    "holes": {
+      "sen_fence": {"min": 1000, "box": [[0.59, 0.69, 0.78, 0.8], [0.224, 0.7, 0.284, 0.795]]}
+    }
   }
 }

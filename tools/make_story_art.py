@@ -30,13 +30,16 @@ HOLES = {'net_torn': 0, 'lion_net': 280}
 def fill_holes(white, bg, min_area):
     """把沒連到四邊、面積 ≥ min_area 的白色連通塊也當成底。
     min_area 也可以寫成 {"min": 面積, "box": [左, 上, 右, 下]}（box 是 0～1 的比例）：
-    只挖整塊都在框裡的白色，用在籠子格子這種比白襪、眼白還小的洞（2026-12-22 燕子送的葫蘆）。"""
+    只挖整塊都在框裡的白色，用在籠子格子這種比白襪、眼白還小的洞（2026-12-22 燕子送的葫蘆）。
+    box 也可以是好幾個框 [[左, 上, 右, 下], ...]，落在任一個框裡就挖。"""
     H, W = white.shape
-    box = None
+    boxes = None
     if isinstance(min_area, dict):
         if 'box' in min_area:
-            l, t, r, b = min_area['box']
-            box = (round(l * W), round(t * H), round(r * W), round(b * H))
+            bl = min_area['box']
+            if not isinstance(bl[0], (list, tuple)):
+                bl = [bl]
+            boxes = [(round(l * W), round(t * H), round(r * W), round(b * H)) for l, t, r, b in bl]
         min_area = min_area.get('min', 1)
     seen = bg.copy()
     for y0, x0 in zip(*np.nonzero(white & ~bg)):
@@ -54,7 +57,7 @@ def fill_holes(white, bg, min_area):
                     comp.append((ny, nx))
         if len(comp) >= min_area:
             ys, xs = zip(*comp)
-            if box and not (box[0] <= min(xs) and max(xs) < box[2] and box[1] <= min(ys) and max(ys) < box[3]):
+            if boxes and not any(b[0] <= min(xs) and max(xs) < b[2] and b[1] <= min(ys) and max(ys) < b[3] for b in boxes):
                 continue
             bg[list(ys), list(xs)] = True
 

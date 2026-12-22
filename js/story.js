@@ -448,7 +448,8 @@
     a.el.style.setProperty('--dur', (instant ? 0 : dur || 0) + 's');
     if (o.x !== undefined) a.el.style.left = o.x + '%';
     // 站得愈下面的愈靠前；小星星例外，永遠在最上層（捧在手心、舉高時不能被公主擋住）
-    if (o.y !== undefined) { a.el.style.top = o.y + '%'; a.el.style.zIndex = String(a.id === 'star' ? 2000 : Math.round(o.y * 10)); }
+    // actors 裡寫 z＝前後微調（加在 y×10 上）：例如疊在透明圓圈「裡面」的角色，腳比圓圈的底高，要 z 才會在圓圈前面
+    if (o.y !== undefined) { a.el.style.top = o.y + '%'; a.el.style.zIndex = String(a.id === 'star' ? 2000 : Math.round(o.y * 10) + a.z); }
     if (o.h !== undefined) a.el.style.height = o.h + '%';
   }
 
@@ -469,7 +470,7 @@
     anim.className = 'a-anim';
     const art = document.createElement('div');
     art.className = 'a-art';
-    const a = { id: def.id, el, loop, anim, art, img: null, flip: !!def.flip, shot: '', moveTimer: 0 };
+    const a = { id: def.id, el, loop, anim, art, img: null, flip: !!def.flip, z: def.z || 0, shot: '', moveTimer: 0 };
     if (def.id === 'star') art.innerHTML = starSvg();
     else {
       a.img = document.createElement('img');
