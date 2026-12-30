@@ -8,15 +8,14 @@
 # 逐字時間：ElevenLabs 回的 alignment 連句首的「[語氣標籤] 」一起算字元，這裡把標籤那段切掉，
 # 剩下的字元要跟腳本的文字一字不差，對不上就停（代表腳本改過但沒重錄）。
 # 中文一定要有；英文還沒錄的故事就只出中文，遊戲會自己退回中文。
-import json, os, re, subprocess
+import json, os, re
+
+from story_levels import render
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..', '..'))
 WORK = os.path.join(ROOT, '_tts', 'stories')
 AUDIO = os.path.join(ROOT, 'assets', 'story', 'audio')
-
-import imageio_ffmpeg
-FF = imageio_ffmpeg.get_ffmpeg_exe()
 
 
 def build_page(sid, n, page, lang, dst=None, url=None):
@@ -24,7 +23,8 @@ def build_page(sid, n, page, lang, dst=None, url=None):
     tools/tts/build_books.py（新書）也用這支，只是放的位置不同。"""
     d = os.path.join(WORK, sid) if lang == 'zh' else os.path.join(WORK, sid, 'en')
     key = 'text' if lang == 'zh' else 'en'
-    t = json.load(open(os.path.join(d, f'p{n}.timing.json'), encoding='utf-8'))
+    timing = os.path.join(d, f'p{n}.timing.json')
+    t = json.load(open(timing, encoding='utf-8'))
     a = t['alignment']
     chars, starts, ends = a['characters'], a['character_start_times_seconds'], a['character_end_times_seconds']
     segs = sorted(t['voice_segments'], key=lambda g: g['dialogue_input_index'])
@@ -48,9 +48,9 @@ def build_page(sid, n, page, lang, dst=None, url=None):
         dst = os.path.join(AUDIO, name)
         url = 'assets/story/audio/' + name
     src = os.path.join(d, f'p{n}.mp3')
-    # 已經轉過、母帶沒換就不重轉（新書的檔名雜湊才不會每次都變、iPad 才不用重抓）
-    if not (os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src)):
-        subprocess.run([FF, '-loglevel', 'error', '-y', '-i', src, '-ac', '1', '-ar', '44100', '-b:a', '64k', dst], check=True)
+    # 新錄音與換過說話時間的頁面才重轉。全書單重建與還原見 story_levels.md。
+    if not os.path.exists(dst) or os.path.getmtime(dst) < max(map(os.path.getmtime, (src, timing))):
+        render(src, dst, segs)
     return {'audio': url, 'dur': round(ends[-1], 2), 'lines': lines}, os.path.getsize(dst)
 
 
