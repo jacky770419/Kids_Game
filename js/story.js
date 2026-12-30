@@ -23,6 +23,7 @@
   const Data = window.StoryData;
   const BOOKS = window.STORY_BOOKS || [];   // 新書的書單（js/story-books.js）：書名、封面、要下載的檔
   const Sync = window.BookSync || null;     // 新書背景下載（js/book-sync.js）
+  const unicorn = window.UI && window.UnicornStory; // 互動模組載入失敗時仍可聽原書
   const $ = (id) => document.getElementById(id);
 
   const selectScreen = $('storySelect');
@@ -108,10 +109,16 @@
   let auto = false;
   try { auto = localStorage.getItem(AUTO_KEY) === '1'; } catch (e) { /* 讀不到就關著 */ }
   let autoTimer = 0;
+  let interactive = false;
+  let activity = null;
+  function clearActivity() {
+    if (activity) activity.destroy();
+    activity = null;
+  }
   function stopAuto() { clearTimeout(autoTimer); autoTimer = 0; }
   function armAuto() {
     stopAuto();
-    if (!auto || !story || !done || instant || !endOverlay.hidden || document.hidden) return;
+    if (!auto || !story || !done || activity || instant || !endOverlay.hidden || document.hidden) return;
     autoTimer = setTimeout(() => {
       autoTimer = 0;
       if (!auto || !story || !done || !endOverlay.hidden) return;
@@ -655,6 +662,21 @@
     done = true;
     while (cueAt < cues.length) fire(cues[cueAt++]);
     setTalking(null, 0);
+    // 原聲播完才出現任務。等候期間仍可手動翻頁、重聽或離開。
+    if (interactive && !instant) {
+      activity = unicorn.start(pageIdx + 1, {
+        lang: pageLang, stage, captionEl, fire, fxAt, makeActor,
+        finish() {
+          clearActivity();
+          readyForNext();
+        }
+      });
+      if (activity) return;
+    }
+    readyForNext();
+  }
+
+  function readyForNext() {
     // 念完了：「下一頁」從白色變綠色、小跳一下（綠色＝可以往下走了；沒念完也能按，只是不提示）
     stNext.classList.add('go', 'ready');
     armAuto();
@@ -708,6 +730,7 @@
   const clampRatio = (k) => Math.max(0.6, Math.min(2.5, k));
 
   function showPage(i, silent) {
+    clearActivity();
     stopAuto();
     cancelAnimationFrame(raf);
     raf = 0;
@@ -803,7 +826,7 @@
   }
 
   let opening = '';
-  function openStory(id, shot) {
+  function openStory(id, shot, playAlong = false) {
     // 截圖模式可以直接開還沒上架（書單裡還沒有）的新書：調分鏡時用
     const meta = BOOKS.find((b) => b.id === id) || (shot && !SCRIPT.stories.some((s) => s.id === id));
     if (meta && !(Data.STAGING[id] && Data.BOOK_SCRIPTS[id])) {
@@ -812,12 +835,13 @@
       const card = cards.get(id);
       if (card) card.classList.add('opening');
       return loadBook(id)
-        .then(() => { opening = ''; if (card) card.classList.remove('opening'); if (selectScreen.hidden === false || shot) openStory(id, shot); })
+        .then(() => { opening = ''; if (card) card.classList.remove('opening'); if (selectScreen.hidden === false || shot) openStory(id, shot, playAlong); })
         .catch(() => { opening = ''; if (card) { card.classList.remove('opening'); refreshCard(id); } });
     }
     story = SCRIPT.stories.find((s) => s.id === id) || Data.BOOK_SCRIPTS[id];
     staging = Data.STAGING[id];
     if (!story || !staging) return Promise.resolve();
+    interactive = playAlong && unicorn && id === unicorn.id;
     refreshKeep();
     if (window.Speech) window.Speech.cancel();   // 小熊泡泡還在念就停下來，不要跟故事疊在一起
     selectScreen.hidden = true;
@@ -836,6 +860,8 @@
   }
 
   function showSelect() {
+    clearActivity();
+    interactive = false;
     stopAuto();
     cancelAnimationFrame(raf);
     raf = 0;
@@ -854,6 +880,7 @@
 
   // 說完了：封面當主角，記一顆星星
   function showEnd() {
+    clearActivity();
     stopAuto();
     audio.pause();
     endCover.style.backgroundImage = 'url("' + staging.cover.bg + '")';
@@ -884,7 +911,12 @@
 
   // 切到別的 App、螢幕關掉：故事停下來；回來按「再聽一次」從這一頁重聽
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden && story) { stopAuto(); audio.pause(); replayBtn.classList.add('pulse'); }
+    if (document.hidden && story) {
+      stopAuto();
+      if (activity && window.Speech) Speech.cancel();
+      audio.pause();
+      replayBtn.classList.add('pulse');
+    }
   });
   window.addEventListener('resize', () => { if (story) layout(); });
   // 字型（粉圓、Andika）比較晚才載好的話字寬會變：載好了把目前這一段字幕重新量一次，才不會超出字幕板
@@ -938,15 +970,26 @@
     titles.push({ el: title, story: s, card: card });
     card.appendChild(pic);
     card.appendChild(title);
+    const playable = unicorn && s.id === unicorn.id;
+    if (playable) unicorn.decorate(card, lang, () => {
+      click();
+      openStory(s.id, false, true);
+    }, () => {
+      click();
+      openStory(s.id);
+    });
     if (doneSet.has(s.id)) addStar(card);
     card.addEventListener('click', () => {
       // 新書還沒下載好、又沒網路：打不開，卡片搖一下就好
       if (card.classList.contains('pending')) { pop(); card.classList.remove('nope'); void card.offsetWidth; card.classList.add('nope'); return; }
       click();
-      openStory(s.id);
+      if (playable) {
+        if (!opening) unicorn.choose(card);
+      } else openStory(s.id);
     });
     cards.set(s.id, card);
-    storyRow.appendChild(card);
+    if (playable) storyRow.prepend(card);
+    else storyRow.appendChild(card);
     if (s.book) refreshCard(s.id);
   });
 
@@ -978,7 +1021,20 @@
       t.el.classList.toggle('en', !!en);
       if (en) t.el.textContent = t.story.title.en;
       // 新書的書名注音寫在書單裡（那本的注音表要打開才會載入）
-      else renderText(t.el, t.story.title.zh, t.story.zy || zhuyinOf(t.story.title.zh), 0);
+      else {
+        const title = t.story.title.zh;
+        const long = title.length > 8;
+        const columns = long ? (unicorn && t.story.id === unicorn.id ? 6 : Math.ceil(title.length / 2)) : title.length;
+        t.el.classList.toggle('long', long);
+        t.el.style.setProperty('--title-size', (60 / columns) + 'cqi');
+        renderText(t.el, title, t.story.zy || zhuyinOf(title), 0);
+        if (long) {
+          // 「公主和迷路的／小獨角獸」分在詞界，其他長標題平均分兩排。
+          const br = document.createElement('span');
+          br.className = 'title-break';
+          t.el.insertBefore(br, t.el.children[columns]);
+        }
+      }
       t.card.setAttribute('aria-label', en ? t.story.title.en : t.story.title.zh);
     });
     const endTitle = $('endTitle');

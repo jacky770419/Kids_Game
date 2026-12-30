@@ -82,6 +82,10 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
     await send('Runtime.enable');
     await send('Page.enable');
     await send('Network.enable');
+    // 故事操作測試使用全新瀏覽器。可略過其他書的背景下載，以免同時抓整套音檔。
+    if (args.includes('--skip-book-downloads')) {
+      await send('Network.setBlockedURLs', { urls: ['*/js/book-sync.js'] });
+    }
     await send('Emulation.setDeviceMetricsOverride', { width: W, height: H, deviceScaleFactor: 1, mobile: false });
 
     const evalJs = async (expr) => {

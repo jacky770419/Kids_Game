@@ -71,6 +71,7 @@ body.story {
 @keyframes st-opening { to { opacity: .6; } }
 
 .story-card {
+  container-type: inline-size;
   display: flex;
   flex-direction: column;
   gap: 6px;
@@ -138,6 +139,16 @@ body.story {
   white-space: normal;
   padding: 0 4px;
 }
+/* 注音也要留在卡片裡。長書名依封面寬度縮字，超過八個字排兩行。 */
+.story-card .story-title:not(.en) {
+  font-size: min(var(--title-size, 30px), 30px);
+  flex-wrap: wrap;
+  align-content: center;
+  row-gap: 3px;
+}
+.story-card .story-title.long:not(.en) { height: 62px; font-size: min(22px, var(--title-size)); }
+.story-card .title-break { flex-basis: 100%; height: 0; }
+#unicornTitle .title-break { display: none; }
 
 /* ---------- 看故事的版面 ----------
    橫向：左邊一排（回家、換故事、上一頁）｜舞台＋下面的字幕板｜右邊一排（再聽一次、下一頁）。
@@ -562,6 +573,127 @@ body.story {
   .story .done-title.en { font-size: clamp(56px, 10vw, 88px); }
 }
 
+/* 互動繪本：書封左上角標記；點書再選純聽或互動。 */
+.pu-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  display: flex;
+  align-items: center;
+  padding: 7px 12px;
+  border-radius: 24px;
+  background: var(--say);
+  border: 3px solid white;
+  font-size: 19px;
+  font-weight: bold;
+  gap: 3px;
+}
+.pu-badge .ic { width: 23px; height: 23px; fill: white; }
+#unicornModes {
+  margin: auto;
+  width: min(580px, 94vw);
+  color: var(--ink);
+  background: #ffe7f3;
+  border: 9px solid white;
+  border-radius: 38px;
+  padding: 10px 10px 30px;
+  box-shadow: 0 12px 0 #ab6497;
+}
+#unicornModes::backdrop { background: rgba(45, 35, 80, .58); }
+.pu-cover {
+  position: relative;
+  border-radius: 24px;
+  height: min(310px, 42dvh);
+  background: center / cover;
+  overflow: hidden;
+}
+#puClose { position: absolute; right: 14px; top: 14px; z-index: 1; }
+#unicornTitle { margin: 12px 0 18px; font-size: min(4.1vw, 29px); }
+.pu-options { display: flex; justify-content: center; gap: 5%; }
+.pu-options .btn.wide { width: 44%; padding: 0; font-size: min(4.2vw, 30px); gap: 6px; }
+.pu-options .btn.wide .ic { width: min(7vw, 40px); }
+#puPlay .ic { fill: white; }
+
+/* 覆在字幕板上，保持字幕原來的量測空間。 */
+.pu-prompt {
+  position: relative;
+  grid-area: cap;
+  place-self: stretch;
+  max-width: calc(var(--u) * 100);
+  justify-self: center;
+  width: 100%;
+  border-radius: 32px;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: calc(var(--u) * 3);
+  font-size: calc(var(--u) * 5.3);
+  line-height: 1.35;
+  padding: 0 3%;
+}
+.pu-prompt.en { font-family: var(--en); font-size: calc(var(--u) * 4.3); }
+.pu-prompt .btn { width: calc(var(--u) * 12); height: calc(var(--u) * 12); border-radius: 50%; }
+.pu-prompt:active .btn { transform: translateY(5px); box-shadow: 0 3px 0 var(--lip); }
+@media (orientation: portrait) {
+  .pu-prompt { font-size: calc(var(--u) * 4.6); }
+}
+.pu-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2500;
+  pointer-events: none;
+}
+.pu-target {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 20%;
+  height: 30%;
+  min-width: 64px;
+  min-height: 64px;
+  border-radius: 50%;
+}
+.pu-target, .pu-path { pointer-events: auto; touch-action: none; }
+.pu-tail { width: 31%; height: 36%; }
+.pu-target::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: calc(var(--u) * .55) dashed white;
+  box-shadow: 0 0 0 calc(var(--u) * .42) #ffb339, 0 0 14px #fff6a5;
+  opacity: 0;
+  animation: pu-glow 1.5s ease-in-out infinite alternate;
+}
+.pu-tail::after { animation-delay: 2s; }
+.pu-help .pu-target::after { animation: none; opacity: 1; }
+@keyframes pu-glow { from { opacity: .15; } to { opacity: .95; } }
+.pu-cloth {
+  width: 15%;
+  height: 22.5%;
+  background: #fff6d2;
+  box-shadow: 0 5px 0 #d59a44;
+}
+.pu-cloth svg { width: 84%; vertical-align: middle; transform: rotate(-14deg); }
+.pu-help .pu-cloth:not(:active) svg { animation: pu-wipe 2.8s infinite; }
+@keyframes pu-wipe {
+  35%, 53% { transform: translate(-185%, 84%) rotate(-10deg); }
+  44%, 62% { transform: translate(-165%, 84%) rotate(10deg); }
+  85% { transform: rotate(-14deg); }
+}
+.pu-step { width: 11%; height: 16.5%; }
+.pu-step .ic {
+  width: 70%;
+  height: 70%;
+  color: #aa601e;
+  fill: #fff6cf;
+  stroke-width: 1.5;
+  filter: drop-shadow(0 2px 0 white);
+}
+.pu-step:not(.lit)::after { display: none; }
+.pu-step.lit .ic { width: 92%; height: 92%; fill: var(--say); }
+.pu-help .pu-step.lit .ic { animation: st-ready 1.3s infinite; }
 @media (prefers-reduced-motion: reduce) {
+  .pu-target::after, .pu-help .pu-cloth:not(:active) svg, .pu-help .pu-step.lit .ic { animation: none; opacity: 1; }
   .a-loop, .sky-star, .waves, .cover-hero img, #stNext.ready, #replayBtn.pulse { animation: none; }
 }

@@ -34,6 +34,17 @@
   <div id="storyRow" class="pic-grid"></div>
 </main>
 
+<dialog id="unicornModes" aria-labelledby="unicornTitle">
+  <div class="pu-cover">
+    <button class="btn sm" id="puClose" type="button" aria-label="返回"><i data-ic="close"></i></button>
+  </div>
+  <div id="unicornTitle" class="story-title"></div>
+  <div class="pu-options">
+    <button class="btn wide" id="puListen" type="button"><i data-ic="ear"></i><span></span></button>
+    <button class="btn wide say" id="puPlay" type="button"><i data-ic="star"></i><span></span></button>
+  </div>
+</dialog>
+
 <main id="playScreen" hidden>
   <!-- 翻頁鈕在舞台左右兩側，不放下緣（下緣是手腕會壓到的地方）。
        舞台和字幕板是平的（不能按）；下一頁念完才變綠色。 -->
@@ -73,6 +84,7 @@
 <script src="js/story-data.js"></script>
 <script src="js/story-books.js"></script>
 <script src="js/book-sync.js"></script>
+<script src="js/story-unicorn.js"></script>
 <script src="js/story.js"></script>
 <script>
 /* 註冊 service worker：離線可玩全靠它。失敗（不支援、file:// 開啟、
